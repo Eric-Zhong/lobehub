@@ -1,0 +1,3608 @@
+{
+  "files": {
+    "apps/server/src/router-hono/index.ts": {
+      "overview": "Hono HTTP 路由中的「index」模块，聚合导出该模块的公共接口（导出 fetchWith），逻辑精简。",
+      "sections": [
+        {
+          "title": "核心函数",
+          "lineRange": [9, 14],
+          "content": "本文件定义了 1 个函数，其中较重要的是 **fetchWith**。fetchWith 位于第 9–14 行，承担主要处理逻辑，建议从这里开始阅读。"
+        }
+      ],
+      "tourOrder": 1,
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 lambdaRouter），实现较为复杂。",
+      "sections": [
+        {
+          "title": "对外接口",
+          "lineRange": [134, 134],
+          "content": "该模块对外导出 1 个符号：lambdaRouter。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 1,
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口。",
+      "sections": [],
+      "tourOrder": 1,
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/agent/index.ts": {
+      "overview": "Hono Agent HTTP 路由中的「index」模块，聚合导出该模块的公共接口。",
+      "sections": [],
+      "tourOrder": 1,
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/middlewares/qstashAuth.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「qstashAuth」模块，实现 qstashAuth、workflowAuth 等符号（导出 qstashAuth、workflowAuth）。",
+      "sections": [
+        {
+          "title": "核心函数",
+          "lineRange": [24, 69],
+          "content": "本文件定义了 2 个函数，其中较重要的是 **qstashAuth**、**workflowAuth**。qstashAuth 位于第 24–60 行，承担主要处理逻辑，建议从这里开始阅读。"
+        },
+        {
+          "title": "对外接口",
+          "lineRange": [24, 63],
+          "content": "该模块对外导出 2 个符号：qstashAuth、workflowAuth。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 2,
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 aiAgentBaseProcedure、aiAgentProcedure、heteroAgentProcedure、aiAgentWriteProcedure 等符号（导出 aiAgentBaseProcedure、aiAgentProcedure、heteroAgentProcedure、aiAgentWriteProcedure）。",
+      "sections": [
+        {
+          "title": "对外接口",
+          "lineRange": [16, 60],
+          "content": "该模块对外导出 4 个符号：aiAgentBaseProcedure、aiAgentProcedure、heteroAgentProcedure、aiAgentWriteProcedure。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 3,
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 bridgeLegacyResumeToSourceIntervention、ResumeApprovalDecisionSchema、ResumeToolResultSchema、validateResumePayload）。",
+      "sections": [
+        {
+          "title": "对外接口",
+          "lineRange": [13, 23],
+          "content": "该模块对外导出 8 个符号：bridgeLegacyResumeToSourceIntervention、ResumeApprovalDecisionSchema、ResumeToolResultSchema、validateResumePayload、AgentInterventionDispatchContext、dispatchClaimedAgentIntervention 等。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 3,
+      "tags": ["api-route", "entry-point", "barrel"]
+    },
+    "apps/server/src/routers/mobile/index.ts": {
+      "overview": "移动端 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 mobileRouter）。",
+      "sections": [
+        {
+          "title": "对外接口",
+          "lineRange": [38, 38],
+          "content": "该模块对外导出 1 个符号：mobileRouter。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 3,
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/_helpers/assertWorkspaceRowManageable.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「assertWorkspaceRowManageable」模块，实现 assertWorkspaceRowManageable、isWorkspaceNonOwner、shouldRestrictBulkDeleteToCreator 等符号（导出 assertWorkspaceRowManageable、isWorkspaceNonOwner、shouldRestrictBulkDeleteToCreator）。",
+      "sections": [
+        {
+          "title": "核心函数",
+          "lineRange": [33, 62],
+          "content": "本文件定义了 3 个函数，其中较重要的是 **assertWorkspaceRowManageable**、**shouldRestrictBulkDeleteToCreator**、**isWorkspaceNonOwner**。assertWorkspaceRowManageable 位于第 33–50 行，承担主要处理逻辑，建议从这里开始阅读。"
+        },
+        {
+          "title": "对外接口",
+          "lineRange": [33, 69],
+          "content": "该模块对外导出 3 个符号：assertWorkspaceRowManageable、isWorkspaceNonOwner、shouldRestrictBulkDeleteToCreator。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 4,
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/conversationResourceGuard.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「conversationResourceGuard」模块，实现 assertCanUseConversationTargets、assertCanViewConversationTargets、assertCanUseMessageTargets、assertCanViewMessageTargets 等符号（导出 assertCanUseConversationTargets、assertCanViewConversationTargets、assertCanUseMessageTargets、assertCanViewMessageTargets），实现较为复杂。",
+      "sections": [
+        {
+          "title": "核心函数",
+          "lineRange": [50, 228],
+          "content": "本文件定义了 13 个函数，其中较重要的是 **resolveConversationTargets**、**filterUserIdsByTopicViewAccess**、**resolveTopicTargets**。resolveConversationTargets 位于第 50–95 行，承担主要处理逻辑，建议从这里开始阅读。"
+        },
+        {
+          "title": "对外接口",
+          "lineRange": [121, 348],
+          "content": "该模块对外导出 9 个符号：assertCanUseConversationTargets、assertCanViewConversationTargets、assertCanUseMessageTargets、assertCanViewMessageTargets、assertCanUseTopicTargets、assertCanViewTopicTargets 等。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 4,
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/_helpers/knowledgeBaseAccess.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「knowledgeBaseAccess」模块，承载相关后端逻辑，逻辑精简。",
+      "sections": [],
+      "tourOrder": 4,
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/deviceWorkspaceGuard.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「deviceWorkspaceGuard」模块，实现 canEditWorkspaceDevice、canOperateWorkspaceDevice、assertWorkspaceDeviceEditable、registerDeviceSkillRoots 等符号（导出 canEditWorkspaceDevice、canOperateWorkspaceDevice、assertWorkspaceDeviceEditable、registerDeviceSkillRoots）。",
+      "sections": [
+        {
+          "title": "核心函数",
+          "lineRange": [152, 73],
+          "content": "本文件定义了 9 个函数，其中较重要的是 **assertWorkspaceRootApproved**、**registerDeviceMemoryRoot**、**registerDeviceSkillRoots**。assertWorkspaceRootApproved 位于第 152–187 行，承担主要处理逻辑，建议从这里开始阅读。"
+        },
+        {
+          "title": "对外接口",
+          "lineRange": [7, 213],
+          "content": "该模块对外导出 7 个符号：canEditWorkspaceDevice、canOperateWorkspaceDevice、assertWorkspaceDeviceEditable、registerDeviceSkillRoots、registerDeviceMemoryRoot、assertWorkspaceRootApproved 等。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 4,
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/types.ts": {
+      "overview": "Agent 运行时基础设施模块中的「types」模块，定义模块使用的类型与接口，实现较为复杂。",
+      "sections": [],
+      "tourOrder": 5,
+      "tags": ["infrastructure", "type-definition"]
+    },
+    "apps/server/src/modules/AgentRuntime/context.ts": {
+      "overview": "Agent 运行时基础设施模块中的「context」模块，承载相关后端逻辑。",
+      "sections": [],
+      "tourOrder": 5,
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/index.ts": {
+      "overview": "Agent 运行时基础设施模块中的「index」模块，聚合导出该模块的公共接口（导出 AgentRuntimeCoordinatorOptions、AgentRuntimeCoordinator、AgentStateManager、createAgentStateManager），逻辑精简。",
+      "sections": [
+        {
+          "title": "对外接口",
+          "lineRange": [1, 10],
+          "content": "该模块对外导出 13 个符号：AgentRuntimeCoordinatorOptions、AgentRuntimeCoordinator、AgentStateManager、createAgentStateManager、createStreamEventManager、isRedisAvailable 等。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 5,
+      "tags": ["infrastructure", "entry-point", "barrel"]
+    },
+    "apps/server/src/modules/Redis/index.ts": {
+      "overview": "Redis 缓存与队列基础设施模块中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tourOrder": 6,
+      "tags": ["infrastructure", "entry-point"]
+    },
+    "apps/server/src/modules/ModelRuntime/index.ts": {
+      "overview": "模型运行时基础设施模块中的「index」模块，聚合导出该模块的公共接口（导出 ServerDefaultHeterogeneousAgentType、SERVER_DEFAULT_HETEROGENEOUS_AGENT_TYPES、resolveRuntimeProvider、buildPayloadFromKeyVaults），实现较为复杂。",
+      "sections": [
+        {
+          "title": "核心函数",
+          "lineRange": [229, 589],
+          "content": "本文件定义了 18 个函数，其中较重要的是 **getParamsFromPayload**、**buildPayloadFromKeyVaults**、**initModelRuntimeFromDB**。getParamsFromPayload 位于第 229–428 行，承担主要处理逻辑，建议从这里开始阅读。"
+        },
+        {
+          "title": "对外接口",
+          "lineRange": [51, 760],
+          "content": "该模块对外导出 12 个符号：ServerDefaultHeterogeneousAgentType、SERVER_DEFAULT_HETEROGENEOUS_AGENT_TYPES、resolveRuntimeProvider、buildPayloadFromKeyVaults、initModelRuntimeWithUserPayload、initModelRuntimeFromDB 等。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 6,
+      "tags": ["infrastructure", "entry-point", "barrel"]
+    },
+    "apps/server/src/modules/Mecha/index.ts": {
+      "overview": "Mecha 核心机制模块中的「index」模块，聚合导出该模块的公共接口（导出 InstalledPlugin、ServerAgentToolsContext、ServerAgentToolsEngineConfig、ServerCreateAgentToolsEngineParams），逻辑精简。",
+      "sections": [
+        {
+          "title": "对外接口",
+          "lineRange": [13, 30],
+          "content": "该模块对外导出 13 个符号：InstalledPlugin、ServerAgentToolsContext、ServerAgentToolsEngineConfig、ServerCreateAgentToolsEngineParams、createServerAgentToolsEngine、createServerToolsEngine 等。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 6,
+      "tags": ["infrastructure", "entry-point", "barrel"]
+    },
+    "apps/server/src/modules/AgentTracing/index.ts": {
+      "overview": "Agent 链路追踪模块中的「index」模块，聚合导出该模块的公共接口（导出 buildFinalSnapshotKey、S3SnapshotStore），逻辑精简。",
+      "sections": [
+        {
+          "title": "对外接口",
+          "lineRange": [1, 1],
+          "content": "该模块对外导出 2 个符号：buildFinalSnapshotKey、S3SnapshotStore。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 6,
+      "tags": ["infrastructure", "entry-point"]
+    },
+    "apps/server/src/services/aiAgent/index.ts": {
+      "overview": "AI Agent 服务入口中的「index」模块，聚合导出该模块的公共接口（导出 AiAgentService），实现较为复杂。",
+      "sections": [
+        {
+          "title": "类与封装",
+          "lineRange": [119, 1034],
+          "content": "类 **AiAgentService**（第 119–1034 行）封装了 30 个方法：constructor、subAgentRunDeps、execAgentTurnDeps、topicStartDeps、getMarketService、resolveOperationTaskId，是该模块面向对象设计的核心。"
+        },
+        {
+          "title": "对外接口",
+          "lineRange": [119, 119],
+          "content": "该模块对外导出 1 个符号：AiAgentService。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 7,
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/document/index.ts": {
+      "overview": "领域服务 document 入口中的「index」模块，聚合导出该模块的公共接口（导出 DocumentService），实现较为复杂。",
+      "sections": [
+        {
+          "title": "类与封装",
+          "lineRange": [57, 1026],
+          "content": "类 **DocumentService**（第 57–1026 行）封装了 28 个方法：constructor、fileService、documentHistoryService、isCollaborativeDocument、assertCanWriteBody、deleteFileRecordAndStorage，是该模块面向对象设计的核心。"
+        },
+        {
+          "title": "对外接口",
+          "lineRange": [57, 57],
+          "content": "该模块对外导出 1 个符号：DocumentService。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 7,
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/fileParse/index.ts": {
+      "overview": "文件解析服务入口中的「index」模块，聚合导出该模块的公共接口（导出 FileParseError、getSharedFileParseRunner、parseFileInWorker、parseDatasetInWorker）。",
+      "sections": [
+        {
+          "title": "核心函数",
+          "lineRange": [51, 149],
+          "content": "本文件定义了 6 个函数，其中较重要的是 **track**、**parseDatasetInWorker**、**chunkContentInWorker**。track 位于第 51–90 行，承担主要处理逻辑，建议从这里开始阅读。"
+        },
+        {
+          "title": "对外接口",
+          "lineRange": [17, 139],
+          "content": "该模块对外导出 5 个符号：FileParseError、getSharedFileParseRunner、parseFileInWorker、parseDatasetInWorker、chunkContentInWorker。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 7,
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/taskGraph/index.ts": {
+      "overview": "任务图服务入口中的「index」模块，聚合导出该模块的公共接口（导出 planSubtaskLayers、TaskGraphService、displaySubtaskPlan、findCycleMembers），实现较为复杂。",
+      "sections": [
+        {
+          "title": "核心函数",
+          "lineRange": [80, 322],
+          "content": "本文件定义了 3 个函数，其中较重要的是 **planSubtaskLayers**、**findCycleMembers**、**displaySubtaskPlan**。planSubtaskLayers 位于第 80–197 行，承担主要处理逻辑，建议从这里开始阅读。"
+        },
+        {
+          "title": "类与封装",
+          "lineRange": [232, 299],
+          "content": "类 **TaskGraphService**（第 232–299 行）封装了 2 个方法：constructor、planForParent，是该模块面向对象设计的核心。"
+        },
+        {
+          "title": "对外接口",
+          "lineRange": [80, 302],
+          "content": "该模块对外导出 3 个符号：planSubtaskLayers、TaskGraphService、displaySubtaskPlan。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 7,
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/message/index.ts": {
+      "overview": "领域服务 message 入口中的「index」模块，聚合导出该模块的公共接口（导出 MessageService、normalizeMessageError、logMessageTiming、createModelTiming），实现较为复杂。",
+      "sections": [
+        {
+          "title": "核心函数",
+          "lineRange": [62, 50],
+          "content": "本文件定义了 4 个函数，其中较重要的是 **describeBatchMutateError**、**normalizeMessageError**、**logMessageTiming**。describeBatchMutateError 位于第 62–72 行，承担主要处理逻辑，建议从这里开始阅读。"
+        },
+        {
+          "title": "类与封装",
+          "lineRange": [107, 645],
+          "content": "类 **MessageService**（第 107–645 行）封装了 25 个方法：constructor、postProcessUrl、getQueryOptions、queryWithSuccess、queryMessages、prepareUiMessages，是该模块面向对象设计的核心。"
+        },
+        {
+          "title": "对外接口",
+          "lineRange": [107, 107],
+          "content": "该模块对外导出 1 个符号：MessageService。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 7,
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/modules/GoalTracing/index.ts": {
+      "overview": "目标链路追踪模块中的「index」模块，聚合导出该模块的公共接口（导出 buildGoalTraceKey、buildGoalTracePartialKey、S3GoalTraceStore），逻辑精简。",
+      "sections": [
+        {
+          "title": "对外接口",
+          "lineRange": [1, 1],
+          "content": "该模块对外导出 3 个符号：buildGoalTraceKey、buildGoalTracePartialKey、S3GoalTraceStore。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 8,
+      "tags": ["infrastructure", "entry-point"]
+    },
+    "apps/server/src/modules/LLMGenerationTracing/index.ts": {
+      "overview": "LLM 生成链路追踪模块中的「index」模块，聚合导出该模块的公共接口（导出 buildTracingKey、S3TracingStore），逻辑精简。",
+      "sections": [
+        {
+          "title": "对外接口",
+          "lineRange": [1, 1],
+          "content": "该模块对外导出 2 个符号：buildTracingKey、S3TracingStore。这些导出构成了本模块与其他层交互的契约。"
+        }
+      ],
+      "tourOrder": 8,
+      "tags": ["infrastructure", "entry-point"]
+    },
+    "apps/server/src/router-hono/agent/handlers/agentAccountDigestFlush.ts": {
+      "overview": "Hono Agent HTTP 路由中的「agentAccountDigestFlush」模块，实现 agentAccountDigestFlush 等符号（导出 agentAccountDigestFlush）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/agentAccountWebhook.ts": {
+      "overview": "Hono Agent HTTP 路由中的「agentAccountWebhook」模块，实现生命周期钩子逻辑（导出 AGENT_ACCOUNT_WEBHOOK_MAX_BYTES、agentAccountWebhookBodyLimit、agentAccountWebhook）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/agentInboxReport.ts": {
+      "overview": "Hono Agent HTTP 路由中的「agentInboxReport」模块，实现 agentInboxReport 等符号（导出 agentInboxReport），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/botCallback.ts": {
+      "overview": "Hono Agent HTTP 路由中的「botCallback」模块，实现 botCallback 等符号（导出 botCallback）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/botReplay.ts": {
+      "overview": "Hono Agent HTTP 路由中的「botReplay」模块，实现 botReplay 等符号（导出 botReplay），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/botWakeFlush.ts": {
+      "overview": "Hono Agent HTTP 路由中的「botWakeFlush」模块，实现 botWakeFlush 等符号（导出 botWakeFlush）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/channel.ts": {
+      "overview": "Hono Agent HTTP 路由中的「channel」模块，实现 channelAdvance、channelCallback 等符号（导出 channelAdvance、channelCallback），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/deviceToolCompletion.ts": {
+      "overview": "Hono Agent HTTP 路由中的「deviceToolCompletion」模块，实现 deviceToolCompletion、toErrorPayload 等符号（导出 deviceToolCompletion、toErrorPayload）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/documentCollab.ts": {
+      "overview": "Hono Agent HTTP 路由中的「documentCollab」模块，实现 documentAccess、documentSeed、documentRoomStatus、documentProjection 等符号（导出 documentAccess、documentSeed、documentRoomStatus、documentProjection）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/router-hono/agent/handlers/execAgent.ts": {
+      "overview": "Hono Agent HTTP 路由中的「execAgent」模块，实现 execAgent 等符号（导出 execAgent）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/finalizeAbandoned.ts": {
+      "overview": "Hono Agent HTTP 路由中的「finalizeAbandoned」模块，实现 finalizeAbandoned 等符号（导出 finalizeAbandoned）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/gatewayCallback.ts": {
+      "overview": "Hono Agent HTTP 路由中的「gatewayCallback」模块，实现 gatewayCallback 等符号（导出 gatewayCallback）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/gatewayCron.ts": {
+      "overview": "Hono Agent HTTP 路由中的「gatewayCron」模块，实现 gatewayCron、sleep、waitUntil、createRuntimeContext 等符号（导出 gatewayCron、sleep、waitUntil、createRuntimeContext），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/gatewayDesiredConnections.ts": {
+      "overview": "Hono Agent HTTP 路由中的「gatewayDesiredConnections」模块，实现 gatewayDesiredConnections、resolvePullHost 等符号（导出 gatewayDesiredConnections、resolvePullHost）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/gatewayStart.ts": {
+      "overview": "Hono Agent HTTP 路由中的「gatewayStart」模块，实现 gatewayStart 等符号（导出 gatewayStart），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/groupMemberCallback.ts": {
+      "overview": "Hono Agent HTTP 路由中的「groupMemberCallback」模块，实现 groupMemberCallback 等符号（导出 groupMemberCallback）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/llmRelay.ts": {
+      "overview": "Hono Agent HTTP 路由中的「llmRelay」模块，实现 llmRelayPayload、llmRelayChunks、authorize、readBodyWithin 等符号（导出 llmRelayPayload、llmRelayChunks、authorize、readBodyWithin）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/messengerInstall.ts": {
+      "overview": "Hono Agent HTTP 路由中的「messengerInstall」模块，实现 messengerInstall 等符号（导出 messengerInstall）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/messengerOAuthCallback.ts": {
+      "overview": "Hono Agent HTTP 路由中的「messengerOAuthCallback」模块，实现 messengerOAuthCallback、redirectToPlatform、errorRedirect 等符号（导出 messengerOAuthCallback、redirectToPlatform、errorRedirect）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/messengerWebhook.ts": {
+      "overview": "Hono Agent HTTP 路由中的「messengerWebhook」模块，实现生命周期钩子逻辑（导出 messengerWebhook），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/platformWebhook.ts": {
+      "overview": "Hono Agent HTTP 路由中的「platformWebhook」模块，实现生命周期钩子逻辑（导出 platformWebhook），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/reapOperations.ts": {
+      "overview": "Hono Agent HTTP 路由中的「reapOperations」模块，实现 reapOperations 等符号（导出 reapOperations）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/resolveOperationOwner.ts": {
+      "overview": "Hono Agent HTTP 路由中的「resolveOperationOwner」模块，实现 resolveOperationOwner 等符号（导出 resolveOperationOwner）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/resumeAbandonedParent.ts": {
+      "overview": "Hono Agent HTTP 路由中的「resumeAbandonedParent」模块，实现 resumeAbandonedParent 等符号（导出 resumeAbandonedParent）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/runStep.ts": {
+      "overview": "Hono Agent HTTP 路由中的「runStep」模块，实现 runStep、runStepHealth、toIsoString、getQStashMessageId 等符号（导出 runStep、runStepHealth、toIsoString、getQStashMessageId），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/shellExpire.ts": {
+      "overview": "Hono Agent HTTP 路由中的「shellExpire」模块，实现 shellExpire 等符号（导出 shellExpire）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/subAgentCallback.ts": {
+      "overview": "Hono Agent HTTP 路由中的「subAgentCallback」模块，实现 subAgentCallback 等符号（导出 subAgentCallback）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/handlers/toolResult.ts": {
+      "overview": "Hono Agent HTTP 路由中的「toolResult」模块，实现 toolResult 等符号（导出 toolResult）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/middlewares/bearerSecretAuth.ts": {
+      "overview": "Hono Agent HTTP 路由中的「bearerSecretAuth」模块，实现 bearerSecretAuth 等符号（导出 bearerSecretAuth）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/middlewares/deviceGatewayServiceAuth.ts": {
+      "overview": "Hono Agent HTTP 路由中的「deviceGatewayServiceAuth」模块，封装可复用的领域业务逻辑（导出 deviceGatewayServiceAuth），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/middlewares/qstashAuth.ts": {
+      "overview": "Hono Agent HTTP 路由中的「qstashAuth」模块，实现 qstashAuth 等符号（导出 qstashAuth）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/middlewares/qstashOrApiKeyAuth.ts": {
+      "overview": "Hono Agent HTTP 路由中的「qstashOrApiKeyAuth」模块，实现 qstashOrApiKeyAuth 等符号（导出 qstashOrApiKeyAuth）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/agent/middlewares/serviceTokenAuth.ts": {
+      "overview": "Hono Agent HTTP 路由中的「serviceTokenAuth」模块，封装可复用的领域业务逻辑（导出 serviceTokenAuth），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/agentBotProviderProcedure.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentBotProviderProcedure」模块，实现 agentBotProviderProcedure、agentBotProviderProcedureWrite 等符号（导出 agentBotProviderProcedure、agentBotProviderProcedureWrite），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/agentShareFeatureGate.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentShareFeatureGate」模块，实现 assertAgentShareVisitorEnabled、assertAgentShareCreationEnabled 等符号（导出 assertAgentShareVisitorEnabled、assertAgentShareCreationEnabled）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/dashboardFeatureGate.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「dashboardFeatureGate」模块，实现 assertDashboardEnabled 等符号（导出 assertDashboardEnabled），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/legacyPluginWriteMetrics.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「legacyPluginWriteMetrics」模块，实现 toClientVersionLabel、recordLegacyPluginWrite、toReleaseLine 等符号（导出 toClientVersionLabel、recordLegacyPluginWrite、toReleaseLine）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/runProvenance.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「runProvenance」模块，实现 resolveRootOperation 等符号（导出 resolveRootOperation）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/sharedTopicText.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「sharedTopicText」模块，实现 sharedTopicText 等符号（导出 sharedTopicText）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/widgetError.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「widgetError」模块，实现 notFound、mapWidgetError 等符号（导出 notFound、mapWidgetError）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_schema/documentHistory.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「documentHistory」模块，实现 DOCUMENT_CONTENT_MAX_LENGTH、DOCUMENT_EDITOR_DATA_MAX_LENGTH、documentHistorySaveSourceSchema、listDocumentHistoryInputSchema 等符号（导出 DOCUMENT_CONTENT_MAX_LENGTH、DOCUMENT_EDITOR_DATA_MAX_LENGTH、documentHistorySaveSourceSchema、listDocumentHistoryInputSchema）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/agentAccount.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentAccount」模块，实现 agentAccountRouter、mapAccountError、assertCanEditAgent、assertAccountEditable 等符号（导出 agentAccountRouter、mapAccountError、assertCanEditAgent、assertAccountEditable），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentBotProvider.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentBotProvider」模块，实现 agentBotProviderRouter、assertStrandedWorkspaceStillManageable、describeApplicationIdConflict、assertAccessSettingsForTRPC 等符号（导出 agentBotProviderRouter、assertStrandedWorkspaceStillManageable、describeApplicationIdConflict、assertAccessSettingsForTRPC），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentBotWake.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentBotWake」模块，实现 agentBotWakeRouter、resolveBotScope、pickLabel 等符号（导出 agentBotWakeRouter、resolveBotScope、pickLabel）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentLabel.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentLabel」模块，实现 agentLabelRouter、getPostgresErrorField、rethrowDuplicateLabelName 等符号（导出 agentLabelRouter、getPostgresErrorField、rethrowDuplicateLabelName）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentRunBoard.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentRunBoard」模块，实现 agentRunBoardRouter 等符号（导出 agentRunBoardRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentShare.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentShare」模块，实现 agentShareConfigSchema、agentShareConfigPatchSchema、agentShareRouter、assertCanManageAgentShare 等符号（导出 agentShareConfigSchema、agentShareConfigPatchSchema、agentShareRouter、assertCanManageAgentShare），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentSignal.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentSignal」模块，实现 agentSignalRouter 等符号（导出 agentSignalRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentSkills.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentSkills」模块，实现 agentSkillsRouter、skillImportErrorToTRPCCode、handleSkillImportError 等符号（导出 agentSkillsRouter、skillImportErrorToTRPCCode、handleSkillImportError），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentTrace.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentTrace」模块，实现 agentTraceRouter 等符号（导出 agentTraceRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiChat.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「aiChat」模块，实现 aiChatRouter、rethrowIdConflict、getRuntimeErrorType、getTRPCErrorCodeFromStatus 等符号（导出 aiChatRouter、rethrowIdConflict、getRuntimeErrorType、getTRPCErrorCodeFromStatus），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiModel.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「aiModel」模块，实现 aiModelRouter、getPostgresErrorField、isDuplicateAiModelError、throwDuplicateAiModelError 等符号（导出 aiModelRouter、getPostgresErrorField、isDuplicateAiModelError、throwDuplicateAiModelError），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiProvider.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「aiProvider」模块，实现 aiProviderRouter、resolveProviderBindingAgentTypes、formatConnectivityError 等符号（导出 aiProviderRouter、resolveProviderBindingAgentTypes、formatConnectivityError），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/apiKey.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「apiKey」模块，实现 apiKeyRouter、normalizeScopes、isWorkspaceAdmin、recordApiKeyAudit 等符号（导出 apiKeyRouter、normalizeScopes、isWorkspaceAdmin、recordApiKeyAudit），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/asr.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「asr」模块，实现 asrRouter、resolveAudio 等符号（导出 asrRouter、resolveAudio）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/auth.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「auth」模块，实现 authRouter 等符号（导出 authRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/botMessage.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「botMessage」模块，实现 botMessageRouter、resolveSendTarget 等符号（导出 botMessageRouter、resolveSendTarget），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/brief.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「brief」模块，实现 briefRouter 等符号（导出 briefRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/canvas.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「canvas」模块，实现 canvasRouter 等符号（导出 canvasRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/changelog.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「changelog」模块，实现 changelogRouter 等符号（导出 changelogRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/channel.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「channel」模块，实现 channelRouter 等符号（导出 channelRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/channelHistory.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「channelHistory」模块，实现 channelHistoryProcedures、operationProcedure 等符号（导出 channelHistoryProcedures、operationProcedure）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/chunk.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「chunk」模块，实现 chunkRouter 等符号（导出 chunkRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/comfyui.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「comfyui」模块，实现 comfyuiRouter 等符号（导出 comfyuiRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/config/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 configRouter、isObject、normalizeBillboardItem、normalizeBillboard）。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/contact.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「contact」模块，实现 contactRouter 等符号（导出 contactRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/dashboard.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「dashboard」模块，实现 dashboardRouter、fail 等符号（导出 dashboardRouter、fail），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/deviceMetric.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「deviceMetric」模块，实现 deviceMetricRouter 等符号（导出 deviceMetricRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/document.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「document」模块，实现 documentRouter、assertCanCreateUnderParent、getFreeDocumentHistorySince、notifyDocumentMentionsBestEffort 等符号（导出 documentRouter、assertCanCreateUnderParent、getFreeDocumentHistorySince、notifyDocumentMentionsBestEffort），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/documentComment.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「documentComment」模块，实现 documentCommentRouter、getAttachmentState、validateCommentBody、assertPermission 等符号（导出 documentCommentRouter、getAttachmentState、validateCommentBody、assertPermission），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/documentLike.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「documentLike」模块，实现 documentLikeRouter、assertDocumentView、toNotFound、publishLikesChanged 等符号（导出 documentLikeRouter、assertDocumentView、toNotFound、publishLikesChanged），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/expertise.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「expertise」模块，实现 expertiseRouter、toMaturity 等符号（导出 expertiseRouter、toMaturity），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/exporter.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「exporter」模块，实现 exporterRouter、loadRegularFont、generatePdfFromMarkdown 等符号（导出 exporterRouter、loadRegularFont、generatePdfFromMarkdown）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/favorite.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「favorite」模块，实现 favoriteRouter 等符号（导出 favoriteRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/file/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 fileRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/file/knowledgeItems.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「knowledgeItems」模块，实现 knowledgeItemsRouter、isMarkdownFile、filterKnowledgeItems 等符号（导出 knowledgeItemsRouter、isMarkdownFile、filterKnowledgeItems），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/file/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 fileProcedure、getKnowledgeItemStatusMap、resolveAccessibleParentDocument 等符号（导出 fileProcedure、getKnowledgeItemStatusMap、resolveAccessibleParentDocument）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/file/queries.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「queries」模块，实现 queriesRouter 等符号（导出 queriesRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/file/remove.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「remove」模块，实现 FILE_ACCESS_CHECK_CONCURRENCY、assertFilesNotInRestrictedKnowledgeBase、removeRouter、assertAllFilesAccessible 等符号（导出 FILE_ACCESS_CHECK_CONCURRENCY、assertFilesNotInRestrictedKnowledgeBase、removeRouter、assertAllFilesAccessible）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/file/transfer.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「transfer」模块，实现 transferRouter 等符号（导出 transferRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/file/update.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「update」模块，实现 updateRouter 等符号（导出 updateRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/file/upload.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「upload」模块，实现 uploadRouter、isStoredObjectAvailable、scopeOperationTokenUpload 等符号（导出 uploadRouter、isStoredObjectAvailable、scopeOperationTokenUpload），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/followUpAction.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「followUpAction」模块，实现 followUpActionRouter 等符号（导出 followUpActionRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/generation.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「generation」模块，实现 generationRouter 等符号（导出 generationRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/generationBatch.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「generationBatch」模块，实现 generationBatchRouter 等符号（导出 generationBatchRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/generationTopic.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「generationTopic」模块，实现 generationTopicRouter 等符号（导出 generationTopicRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/image/defaultModel.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「defaultModel」模块，实现 buildEnabledImageProviderModels 等符号（导出 buildEnabledImageProviderModels），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/image/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 imageRouter、isErrorBatchResult），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/image/utils.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「utils」模块，提供通用工具函数（导出 applyLookupPricingParamDefaults、validateNoUrlsInConfig、findUnsupportedImageParams）。",
+      "sections": [],
+      "tags": ["api-route", "utility"]
+    },
+    "apps/server/src/routers/lambda/importer.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「importer」模块，实现 importerRouter 等符号（导出 importerRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/inboundWebhook.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「inboundWebhook」模块，实现生命周期钩子逻辑（导出 inboundWebhookRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/klavis.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「klavis」模块，实现 klavisRouter 等符号（导出 klavisRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/knowledge.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「knowledge」模块，实现 knowledgeRouter 等符号（导出 knowledgeRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/knowledgeBase.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「knowledgeBase」模块，实现 mergeKnowledgeBaseCover、knowledgeBaseRouter、assertKnowledgeItemsAccessible、assertNotDedicatedKnowledgeBase 等符号（导出 mergeKnowledgeBaseCover、knowledgeBaseRouter、assertKnowledgeItemsAccessible、assertNotDedicatedKnowledgeBase），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/linear.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「linear」模块，实现 LINEAR_RECONNECT_REQUIRED、linearRouter、callLinear、syncService 等符号（导出 LINEAR_RECONNECT_REQUIRED、linearRouter、callLinear、syncService），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/llmGenerationTracing.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「llmGenerationTracing」模块，实现 llmGenerationTracingRouter 等符号（导出 llmGenerationTracingRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/meeting.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「meeting」模块，实现 meetingRouter、notFound、isAudioFileType、fail 等符号（导出 meetingRouter、notFound、isAudioFileType、fail），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/metric.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「metric」模块，实现 metricRouter、mapMetricError、notFound、assertSubjectVisible 等符号（导出 metricRouter、mapMetricError、notFound、assertSubjectVisible），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/acceptanceCommentAccess.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「acceptanceCommentAccess」模块，实现 resolveAcceptanceCommentAccess、resolveSiteReviewAccess 等符号（导出 resolveAcceptanceCommentAccess、resolveSiteReviewAccess）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/acceptanceFeedbackRepair.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「acceptanceFeedbackRepair」模块，实现 readAcceptanceRepair、dispatchAcceptanceFeedbackRepair、rootCommentIds、snapshotFeedback 等符号（导出 readAcceptanceRepair、dispatchAcceptanceFeedbackRepair、rootCommentIds、snapshotFeedback），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/acceptancePreviewUrl.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「acceptancePreviewUrl」模块，实现 previewUrlSchema、recordPreviewUrl、isPreviewUrl 等符号（导出 previewUrlSchema、recordPreviewUrl、isPreviewUrl）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/acceptanceReadScope.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「acceptanceReadScope」模块，实现 canReadAcceptance 等符号（导出 canReadAcceptance）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/acceptanceRepairDispatch.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「acceptanceRepairDispatch」模块，实现 dispatchAcceptanceRepair 等符号（导出 dispatchAcceptanceRepair）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/acceptanceStatus.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「acceptanceStatus」模块，实现 acceptanceStatusOverrideSchema、settleGoalSignOff、applyAcceptanceStatus 等符号（导出 acceptanceStatusOverrideSchema、settleGoalSignOff、applyAcceptanceStatus）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/acceptanceWriteScope.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「acceptanceWriteScope」模块，实现 canManageAcceptance、filterManageableAcceptances、isDeciderRole 等符号（导出 canManageAcceptance、filterManageableAcceptances、isDeciderRole）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/goalBriefAction.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「goalBriefAction」模块，实现 applyGoalBriefAction 等符号（导出 applyGoalBriefAction）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/goalGateAcceptance.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「goalGateAcceptance」模块，实现 gateDecisionInput、withGoalGateAnswer、assertNotHoldingRelease、answerGoalGate 等符号（导出 gateDecisionInput、withGoalGateAnswer、assertNotHoldingRelease、answerGoalGate）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/taskListSchemas.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「taskListSchemas」模块，实现 taskListFilterSchema、listSchema、groupListSchema、resolveClosedAfter 等符号（导出 taskListFilterSchema、listSchema、groupListSchema、resolveClosedAfter）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/acceptance/bundle.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「bundle」模块，实现 bundleRouter 等符号（导出 bundleRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/acceptance/collaboration.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「collaboration」模块，实现 formatCollaboratorMessage、collaborationRouter、resolveCollaboration、isAgentRunning 等符号（导出 formatCollaboratorMessage、collaborationRouter、resolveCollaboration、isAgentRunning）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/acceptance/deliveryLinks.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「deliveryLinks」模块，实现 deliveryLinksRouter 等符号（导出 deliveryLinksRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/acceptance/flow.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「flow」模块，实现 flowRouter 等符号（导出 flowRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/acceptance/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 resolveAcceptanceForWrite、acceptanceRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/acceptance/listManagement.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「listManagement」模块，实现 listManagementRouter、withManageFlag 等符号（导出 listManagementRouter、withManageFlag），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/acceptance/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 ACCEPTANCE_DECISION_FORBIDDEN、publicAcceptanceProcedure、acceptanceProcedure、acceptanceWriteProcedure 等符号（导出 ACCEPTANCE_DECISION_FORBIDDEN、publicAcceptanceProcedure、acceptanceProcedure、acceptanceWriteProcedure）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/acceptance/repair.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「repair」模块，实现 repairRouter 等符号（导出 repairRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/acceptance/review.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「review」模块，实现 reviewRouter 等符号（导出 reviewRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/acceptance/schemas.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「schemas」模块，实现 reviewAnnotationsSchema 等符号（导出 reviewAnnotationsSchema）。",
+      "sections": [],
+      "tags": ["api-route", "type-definition"]
+    },
+    "apps/server/src/routers/lambda/acceptance/subject.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「subject」模块，实现 subjectRouter 等符号（导出 subjectRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/acceptanceComment.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「acceptanceComment」模块，实现 acceptanceCommentRouter、enrich、requireComment、assertAuthorAgentUsable 等符号（导出 acceptanceCommentRouter、enrich、requireComment、assertAuthorAgentUsable），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentNotify.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentNotify」模块，实现 createAgentNotifyRouter、agentNotifyRouter、getStreamManager 等符号（导出 createAgentNotifyRouter、agentNotifyRouter、getStreamManager），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/task/batch.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「batch」模块，实现 batchRouter、batchService、toChangedRow、revertService 等符号（导出 batchRouter、batchService、toChangedRow、revertService）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/task/comments.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「comments」模块，实现 commentsRouter、collectTaskCommentRecipients、isTaskHiddenFrom、filterRecipientsByTaskAccess 等符号（导出 commentsRouter、collectTaskCommentRecipients、isTaskHiddenFrom、filterRecipientsByTaskAccess），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/task/execution.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「execution」模块，实现 createTaskExecutionRouter、executionRouter 等符号（导出 createTaskExecutionRouter、executionRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/task/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 taskRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/task/lifecycle.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「lifecycle」模块，实现 lifecycleRouter 等符号（导出 lifecycleRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/task/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 taskProcedure、taskProcedureWrite、idInput、taskVerifyConfigPatchSchema 等符号（导出 taskProcedure、taskProcedureWrite、idInput、taskVerifyConfigPatchSchema）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/task/queries.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「queries」模块，实现 queriesRouter 等符号（导出 queriesRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/task/relations.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「relations」模块，实现 relationsRouter 等符号（导出 relationsRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/task/review.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「review」模块，实现 reviewRouter 等符号（导出 reviewRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/task/update.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「update」模块，实现 updateRouter、resolveActivityActor 等符号（导出 updateRouter、resolveActivityActor），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/music/error.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「error」模块，实现 createMusicTaskError、readErrorMessage、readErrorType 等符号（导出 createMusicTaskError、readErrorMessage、readErrorType）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/music/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 musicRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/notebook.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「notebook」模块，实现 notebookRouter 等符号（导出 notebookRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/notification.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「notification」模块，实现 notificationRouter 等符号（导出 notificationRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/oauthApp.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「oauthApp」模块，实现 oauthAppRouter、stripSecret 等符号（导出 oauthAppRouter、stripSecret）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/oauthDeviceFlow.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「oauthDeviceFlow」模块，实现 oauthDeviceFlowRouter、getOAuthConfig 等符号（导出 oauthDeviceFlowRouter、getOAuthConfig）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/plugin.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「plugin」模块，实现 pluginRouter 等符号（导出 pluginRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/projectReview.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「projectReview」模块，实现 projectReviewRouter 等符号（导出 projectReviewRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/pushToken.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「pushToken」模块，实现 pushTokenRouter 等符号（导出 pushTokenRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/ragEval.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「ragEval」模块，实现 ragEvalRouter 等符号（导出 ragEvalRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/recent.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「recent」模块，实现 recentRouter 等符号（导出 recentRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/resourceTransferRequest.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「resourceTransferRequest」模块，实现 resourceTransferRequestRouter、enrichRequests 等符号（导出 resourceTransferRequestRouter、enrichRequests），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/scm.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「scm」模块，实现 GITHUB_INSTALL_PATH、scmRouter 等符号（导出 GITHUB_INSTALL_PATH、scmRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/search.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「search」模块，实现 searchRouter、calculateMarketplaceRelevance、wantsMarketplace、once 等符号（导出 searchRouter、calculateMarketplaceRelevance、wantsMarketplace、once），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/sessionGroup.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「sessionGroup」模块，实现 sessionGroupRouter 等符号（导出 sessionGroupRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/share.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「share」模块，实现 shareRouter、resolveVisitorUploadAbility 等符号（导出 shareRouter、resolveVisitorUploadAbility），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/taskLabel.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「taskLabel」模块，实现 taskLabelRouter、getPostgresErrorField、rethrowLabelError 等符号（导出 taskLabelRouter、getPostgresErrorField、rethrowLabelError）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/taskTemplate.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「taskTemplate」模块，实现 taskTemplateRouter 等符号（导出 taskTemplateRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/thread.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「thread」模块，实现 threadRouter、ensureThreadCreated 等符号（导出 threadRouter、ensureThreadCreated）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/trash.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「trash」模块，实现 trashRouter、assertProjectFilterReadable、sideFilter、isWorkspaceManager 等符号（导出 trashRouter、assertProjectFilterReadable、sideFilter、isWorkspaceManager）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/tts.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「tts」模块，实现 ttsRouter 等符号（导出 ttsRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/upload.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「upload」模块，实现 uploadRouter、assertOperationTokenUpload、getMultipartPartSize、getActiveSession 等符号（导出 uploadRouter、assertOperationTokenUpload、getMultipartPartSize、getActiveSession），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/usage.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「usage」模块，实现 usageRouter 等符号（导出 usageRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/userMemory.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「userMemory」模块，实现 userMemoryRouter、getUserMemoryExtractionTimeoutMs 等符号（导出 userMemoryRouter、getUserMemoryExtractionTimeoutMs），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/userSkill.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「userSkill」模块，实现 userSkillRouter 等符号（导出 userSkillRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/video/error.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「error」模块，实现 createVideoTaskSubmitError 等符号（导出 createVideoTaskSubmitError），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/video/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 videoRouter、getVideoGenerationRoute、withErrorBatchAsyncTaskIds），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/webBrowsing.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「webBrowsing」模块，实现 webBrowsingRouter 等符号（导出 webBrowsingRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/widget.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「widget」模块，实现 widgetRouter、fail 等符号（导出 widgetRouter、fail），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/work.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「work」模块，实现 workRouter 等符号（导出 workRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/workspaceUserSettings.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「workspaceUserSettings」模块，实现 workspaceUserSettingsRouter 等符号（导出 workspaceUserSettingsRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/agentInterventionError.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentInterventionError」模块，实现 mapAgentInterventionTRPCError 等符号（导出 mapAgentInterventionTRPCError）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/execAgentClientIds.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「execAgentClientIds」模块，实现 execAgentClientIdsSchema 等符号（导出 execAgentClientIdsSchema），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/groupMemberContinuationResult.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「groupMemberContinuationResult」模块，实现 toClientExecAgentResult 等符号（导出 toClientExecAgentResult），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_schema/agentIntervention.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentIntervention」模块，实现 AgentInterventionReviewTokenSchema、AgentInterventionRequestRevisionSchema、AgentInterventionResolutionActionSchema、GetAgentInterventionReviewSchema 等符号（导出 AgentInterventionReviewTokenSchema、AgentInterventionRequestRevisionSchema、AgentInterventionResolutionActionSchema、GetAgentInterventionReviewSchema），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/agentSteerQueue.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentSteerQueue」模块，实现 agentSteerQueueRouter、within、storedComposer、toScope 等符号（导出 agentSteerQueueRouter、within、storedComposer、toScope），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/clientTaskThread.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「clientTaskThread」模块，实现 clientTaskThreadRouter 等符号（导出 clientTaskThreadRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/continuationInterventionConfig.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「continuationInterventionConfig」模块，实现 mergeContinuationUserInterventionConfig 等符号（导出 mergeContinuationUserInterventionConfig）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/exec.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「exec」模块，实现 bridgeLegacyResumeToSourceIntervention、execRouter 等符号（导出 bridgeLegacyResumeToSourceIntervention、execRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/execSchemas.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「execSchemas」模块，实现 LlmExecutorSchema、ResumeApprovalDecisionSchema、ResumeToolResultSchema、validateResumePayload 等符号（导出 LlmExecutorSchema、ResumeApprovalDecisionSchema、ResumeToolResultSchema、validateResumePayload），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/gatewayRelay.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「gatewayRelay」模块，实现 gatewayRelayRouter 等符号（导出 gatewayRelayRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/guards.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「guards」模块，实现 resolveHeteroTopicWorkspace、assertCanUseOperationAgent、assertCanUseAgentRunConversation 等符号（导出 resolveHeteroTopicWorkspace、assertCanUseOperationAgent、assertCanUseAgentRunConversation）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/hetero.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「hetero」模块，实现 heteroRouter、publishClaimedHeteroIntervention、authorizeOperationCallback 等符号（导出 heteroRouter、publishClaimedHeteroIntervention、authorizeOperationCallback），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/intervention.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「intervention」模块，实现 interventionRouter 等符号（导出 interventionRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/interventionDispatch.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「interventionDispatch」模块，实现 dispatchClaimedAgentIntervention、publishedStatusForRuntimeAction、sameNullable、sameStringSet 等符号（导出 dispatchClaimedAgentIntervention、publishedStatusForRuntimeAction、sameNullable、sameStringSet），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/localHeteroRunFee.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「localHeteroRunFee」模块，实现 localHeteroRunFeeRouter、mintLocalHeteroRunFeeId 等符号（导出 localHeteroRunFeeRouter、mintLocalHeteroRunFeeId）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/operationStatus.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「operationStatus」模块，实现 operationStatusRouter、extractTaskErrorMessage、formatTaskError 等符号（导出 operationStatusRouter、extractTaskErrorMessage、formatTaskError），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/runControl.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「runControl」模块，实现 runControlRouter 等符号（导出 runControlRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/serverDefaultHetero.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「serverDefaultHetero」模块，实现 resolveServerDefaultHeterogeneousCapability、serverDefaultHeteroRouter、assertServerDefaultControlAuth、resolveServerDefaultControlOperation 等符号（导出 resolveServerDefaultHeterogeneousCapability、serverDefaultHeteroRouter、assertServerDefaultControlAuth、resolveServerDefaultControlOperation），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/aiAgent/utils.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「utils」模块，提供通用工具函数（导出 createUiMessageFileUrlResolver、acceptsMemberRuntimeEndOf、acceptsFileWorksOf），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "utility"]
+    },
+    "apps/server/src/routers/lambda/shareChat/conversation.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「conversation」模块，实现 conversationRouter 等符号（导出 conversationRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/shareChat/exec.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「exec」模块，实现 execRouter、assertShareVisitorFiles 等符号（导出 execRouter、assertShareVisitorFiles），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/shareChat/gateway.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「gateway」模块，实现 gatewayRouter 等符号（导出 gatewayRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/shareChat/guards.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「guards」模块，实现 resolveLinkShareOrThrow、findVisitorTopicOrThrow、toVisitorSafeStartupError 等符号（导出 resolveLinkShareOrThrow、findVisitorTopicOrThrow、toVisitorSafeStartupError）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/shareChat/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 shareChatRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/shareChat/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 shareChatProcedure、ShareTopicScopeSchema 等符号（导出 shareChatProcedure、ShareTopicScopeSchema）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/shareChat/runControl.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「runControl」模块，实现 runControlRouter、authorizeVisitorRunningOperation 等符号（导出 runControlRouter、authorizeVisitorRunningOperation），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/shareChat/runScope.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「runScope」模块，实现 createShareRunScope 等符号（导出 createShareRunScope）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/shareChat/upload.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「upload」模块，实现 uploadRouter、shareUploadPrefix、shareStorageBlocked、toVisitorStorageBlock 等符号（导出 uploadRouter、shareUploadPrefix、shareStorageBlocked、toVisitorStorageBlock），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/handlers/onThreadComplete.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「onThreadComplete」模块，实现 onThreadComplete 等符号（导出 onThreadComplete）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/handlers/onTrajectoryComplete.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「onTrajectoryComplete」模块，实现 onTrajectoryComplete 等符号（导出 onTrajectoryComplete）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/workflows/executeTestCase.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「executeTestCase」模块，实现 executeTestCaseHandler、executeTestCaseWorkflowOptions 等符号（导出 executeTestCaseHandler、executeTestCaseWorkflowOptions）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/workflows/finalizeRun.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「finalizeRun」模块，实现 finalizeRunHandler、finalizeRunWorkflowOptions、statusOf 等符号（导出 finalizeRunHandler、finalizeRunWorkflowOptions、statusOf）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/workflows/paginateTestCases.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「paginateTestCases」模块，实现 paginateTestCasesHandler、paginateTestCasesWorkflowOptions 等符号（导出 paginateTestCasesHandler、paginateTestCasesWorkflowOptions）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/workflows/resumeAgentTrajectory.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「resumeAgentTrajectory」模块，实现 resumeAgentTrajectoryHandler、resumeAgentTrajectoryWorkflowOptions 等符号（导出 resumeAgentTrajectoryHandler、resumeAgentTrajectoryWorkflowOptions）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/workflows/resumeThreadTrajectory.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「resumeThreadTrajectory」模块，实现 resumeThreadTrajectoryHandler、resumeThreadTrajectoryWorkflowOptions 等符号（导出 resumeThreadTrajectoryHandler、resumeThreadTrajectoryWorkflowOptions）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/workflows/runAgentTrajectory.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「runAgentTrajectory」模块，实现 runAgentTrajectoryHandler、runAgentTrajectoryWorkflowOptions 等符号（导出 runAgentTrajectoryHandler、runAgentTrajectoryWorkflowOptions）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/workflows/runBenchmark.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「runBenchmark」模块，实现 runBenchmarkHandler、runBenchmarkWorkflowOptions 等符号（导出 runBenchmarkHandler、runBenchmarkWorkflowOptions）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-eval-run/workflows/runThreadTrajectory.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「runThreadTrajectory」模块，实现 runThreadTrajectoryHandler、runThreadTrajectoryWorkflowOptions 等符号（导出 runThreadTrajectoryHandler、runThreadTrajectoryWorkflowOptions）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-signal/handlers/pruneSignals.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「pruneSignals」模块，实现 pruneSignals 等符号（导出 pruneSignals）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-signal/handlers/scheduleNightlyReview.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「scheduleNightlyReview」模块，实现 scheduleNightlyReview、readBoundedPositiveInteger、readWhitelist、readJobs 等符号（导出 scheduleNightlyReview、readBoundedPositiveInteger、readWhitelist、readJobs）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/agent-signal/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/agent-signal/workflows/nightlyReview.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「nightlyReview」模块，实现 paginateNightlyReviewUsers、executeNightlyReviewUser、paginateNightlyReviewUsersOptions、executeNightlyReviewUserOptions 等符号（导出 paginateNightlyReviewUsers、executeNightlyReviewUser、paginateNightlyReviewUsersOptions、executeNightlyReviewUserOptions），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/router-hono/workflows/expertise-history/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/expertise-rejection/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/goal/handlers/advance.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「advance」模块，实现 advance 等符号（导出 advance）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/goal/handlers/sweep.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「sweep」模块，实现 sweep、fanout、publishAll 等符号（导出 sweep、fanout、publishAll）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/goal/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/inbound-webhook/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口（导出 inboundWebhookWorkflowApp），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/memory-user-memory/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/memory-user-memory/workflows/consolidation.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「consolidation」模块，实现 consolidationHandler、consolidationWorkflowOptions、synthesizeAndApply 等符号（导出 consolidationHandler、consolidationWorkflowOptions、synthesizeAndApply），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/memory-user-memory/workflows/hourly.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「hourly」模块，实现 hourlyWorkflowHandler、hourlyWorkflowOptions、resolveBaseUrl、scheduleNightlyConsolidation 等符号（导出 hourlyWorkflowHandler、hourlyWorkflowOptions、resolveBaseUrl、scheduleNightlyConsolidation），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/memory-user-memory/workflows/personaUpdate.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「personaUpdate」模块，实现 personaUpdateHandler、personaUpdateWorkflowOptions 等符号（导出 personaUpdateHandler、personaUpdateWorkflowOptions）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/memory-user-memory/workflows/processTopic.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「processTopic」模块，实现 processTopicHandler、processTopicWorkflowOptions、isUntrackedRunOfBannedUser 等符号（导出 processTopicHandler、processTopicWorkflowOptions、isUntrackedRunOfBannedUser），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/memory-user-memory/workflows/processTopics.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「processTopics」模块，实现 processTopicsHandler、processTopicsWorkflowOptions 等符号（导出 processTopicsHandler、processTopicsWorkflowOptions），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/memory-user-memory/workflows/processUserTopics.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「processUserTopics」模块，实现 processUserTopicsHandler、processUserTopicsWorkflowOptions 等符号（导出 processUserTopicsHandler、processUserTopicsWorkflowOptions），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/memory-user-memory/workflows/processUsers.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「processUsers」模块，实现 processUsersHandler、processUsersWorkflowOptions 等符号（导出 processUsersHandler、processUsersWorkflowOptions）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/memory-user-memory/workflows/runGuard.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「runGuard」模块，实现 ensureWorkflowStarted、checkGuard、getRedis、getPayloadUserId 等符号（导出 ensureWorkflowStarted、checkGuard、getRedis、getPayloadUserId）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/memory-user-memory/workflows/utils.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「utils」模块，提供通用工具函数（导出 serializeWorkflowCursor、isHourlyMemoryExtractionCancelled、appendHourlyWorkflowRunId、markHourlyMemoryExtractionSuccess）。",
+      "sections": [],
+      "tags": ["api-route", "utility", "barrel"]
+    },
+    "apps/server/src/router-hono/workflows/onboarding-task-recommendation/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口（导出 processTaskRecommendationsWorkflow）。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/onboarding-understanding/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口（导出 processDetailedPersonaWorkflow、processCollectedWorkflow、processProvidersWorkflow）。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/qstashClient.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「qstashClient」模块，实现 createWorkflowQstashClient、upstashWorkflowExtraHeaders 等符号（导出 createWorkflowQstashClient、upstashWorkflowExtraHeaders），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/task/handlers/heartbeatTick.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「heartbeatTick」模块，实现 heartbeatTick 等符号（导出 heartbeatTick），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/task/handlers/onCreatorComplete.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「onCreatorComplete」模块，实现 onCreatorComplete 等符号（导出 onCreatorComplete）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/task/handlers/onTopicComplete.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「onTopicComplete」模块，实现 onTopicComplete 等符号（导出 onTopicComplete）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/task/handlers/scheduleDispatch.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「scheduleDispatch」模块，实现 scheduleDispatch、latest、reserve、release 等符号（导出 scheduleDispatch、latest、reserve、release），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/task/handlers/scheduleExecute.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「scheduleExecute」模块，实现 scheduleExecute 等符号（导出 scheduleExecute）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/task/handlers/scheduledRunKinds.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「scheduledRunKinds」模块，实现 dispatchScheduledRun、runResumeAfterRateLimit、runDelayedStart 等符号（导出 dispatchScheduledRun、runResumeAfterRateLimit、runDelayedStart）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/task/handlers/scheduledTopicDispatch.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「scheduledTopicDispatch」模块，实现 scheduledTopicDispatch 等符号（导出 scheduledTopicDispatch）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/task/handlers/watchdog.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「watchdog」模块，实现 watchdog 等符号（导出 watchdog）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/task/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/topic-auto-summary/dispatch.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「dispatch」模块，实现 dispatchTopicAutoSummary、dispatchTopicAutoSummaryOptions、boundedInteger 等符号（导出 dispatchTopicAutoSummary、dispatchTopicAutoSummaryOptions、boundedInteger）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/topic-auto-summary/execute.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「execute」模块，实现 executeTopicAutoSummary、executeTopicAutoSummaryOptions 等符号（导出 executeTopicAutoSummary、executeTopicAutoSummaryOptions），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/topic-auto-summary/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/trash/handlers/purge.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「purge」模块，实现 purge 等符号（导出 purge）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/trash/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/verify/handlers/onEvidenceComplete.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「onEvidenceComplete」模块，实现 onEvidenceComplete 等符号（导出 onEvidenceComplete），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/verify/handlers/onOperationComplete.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「onOperationComplete」模块，实现 onOperationComplete 等符号（导出 onOperationComplete），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/verify/handlers/onVerifierComplete.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「onVerifierComplete」模块，实现 onVerifierComplete 等符号（导出 onVerifierComplete）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/verify/handlers/sweep.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「sweep」模块，实现 sweep 等符号（导出 sweep）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/verify/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/workflows/widget/handlers/runWidget.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「runWidget」模块，实现 runWidget 等符号（导出 runWidget）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/workflows/widget/handlers/tick.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「tick」模块，实现 RUN_WIDGET_PATH、widgetRunDeduplicationId、widgetResumeDeduplicationId、tick 等符号（导出 RUN_WIDGET_PATH、widgetRunDeduplicationId、widgetResumeDeduplicationId、tick）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/router-hono/workflows/widget/index.ts": {
+      "overview": "Hono 工作流 HTTP 路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/modules/AgentRuntime/AgentRuntimeCoordinator.ts": {
+      "overview": "Agent 运行时基础设施模块中的「AgentRuntimeCoordinator」模块，实现 AgentRuntimeCoordinator、hasEnteredStreamEndState 等符号（导出 AgentRuntimeCoordinator、hasEnteredStreamEndState），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/AgentStateManager.ts": {
+      "overview": "Agent 运行时基础设施模块中的「AgentStateManager」模块，实现 resetStripOperationToolsetCache、AgentStateManager、readToolSetCache、writeToolSetCache 等符号（导出 resetStripOperationToolsetCache、AgentStateManager、readToolSetCache、writeToolSetCache），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/GatewayStreamNotifier.ts": {
+      "overview": "Agent 运行时基础设施模块中的「GatewayStreamNotifier」模块，实现 pickGatewayInitMeta、GatewayStreamNotifier 等符号（导出 pickGatewayInitMeta、GatewayStreamNotifier），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/InMemoryAgentStateManager.ts": {
+      "overview": "Agent 运行时基础设施模块中的「InMemoryAgentStateManager」模块，实现 InMemoryAgentStateManager、inMemoryAgentStateManager 等符号（导出 InMemoryAgentStateManager、inMemoryAgentStateManager），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/InMemoryStreamEventManager.ts": {
+      "overview": "Agent 运行时基础设施模块中的「InMemoryStreamEventManager」模块，实现 InMemoryStreamEventManager、inMemoryStreamEventManager、getDefaultReasonDetail 等符号（导出 InMemoryStreamEventManager、inMemoryStreamEventManager、getDefaultReasonDetail），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/RuntimeExecutors.ts": {
+      "overview": "Agent 运行时基础设施模块中的「RuntimeExecutors」模块，实现 RuntimeExecutorContext、createRuntimeExecutors 等符号（导出 RuntimeExecutorContext、createRuntimeExecutors），逻辑精简。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/StreamEventManager.ts": {
+      "overview": "Agent 运行时基础设施模块中的「StreamEventManager」模块，实现 getDefaultReasonDetail、stripFinalStateInEventData、compareStreamIds、StreamEventManager 等符号（导出 getDefaultReasonDetail、stripFinalStateInEventData、compareStreamIds、StreamEventManager），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/ToolResultWaiter.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ToolResultWaiter」模块，实现 ToolResultWaiter、resultKey 等符号（导出 ToolResultWaiter、resultKey）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/ServerBlobStore.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ServerBlobStore」模块，实现 ServerBlobStore 等符号（导出 ServerBlobStore），逻辑精简。",
+      "sections": [],
+      "tags": ["infrastructure", "data-access", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/ServerCompressionTransport.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ServerCompressionTransport」模块，实现 ServerCompressionTransport 等符号（导出 ServerCompressionTransport）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/ServerContextBuilder.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ServerContextBuilder」模块，实现 ServerContextBuilder 等符号（导出 ServerContextBuilder）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/ServerLLMTransport.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ServerLLMTransport」模块，实现 ServerLLMTransport、ServerLLMRetryPolicy、ServerLLMTrace、getErrorMessage 等符号（导出 ServerLLMTransport、ServerLLMRetryPolicy、ServerLLMTrace、getErrorMessage），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/ServerLifecycleSink.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ServerLifecycleSink」模块，实现 ServerLifecycleSink 等符号（导出 ServerLifecycleSink）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/ServerMessageTransport.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ServerMessageTransport」模块，实现 ServerMessageTransport 等符号（导出 ServerMessageTransport）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/ServerOperationStore.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ServerOperationStore」模块，实现 ServerOperationStore 等符号（导出 ServerOperationStore）。",
+      "sections": [],
+      "tags": ["infrastructure", "data-access", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/ServerStreamSink.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ServerStreamSink」模块，实现 ServerStreamSink 等符号（导出 ServerStreamSink）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/ServerSubAgentTransport.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ServerSubAgentTransport」模块，实现 ServerSubAgentTransport、fallbackResult 等符号（导出 ServerSubAgentTransport、fallbackResult）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/ServerToolTransport.ts": {
+      "overview": "Agent 运行时基础设施模块中的「ServerToolTransport」模块，实现 ServerToolTransport 等符号（导出 ServerToolTransport），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/serverCallLlmAttempt.ts": {
+      "overview": "Agent 运行时基础设施模块中的「serverCallLlmAttempt」模块，实现 createStreamExecutionError、ServerCallLlmAttempt、createServerCallLlmAttempt 等符号（导出 createStreamExecutionError、ServerCallLlmAttempt、createServerCallLlmAttempt），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/serverCallLlmContextBuilder.ts": {
+      "overview": "Agent 运行时基础设施模块中的「serverCallLlmContextBuilder」模块，实现 buildServerCallLlmContext、hasTrailingTodoMutation 等符号（导出 buildServerCallLlmContext、hasTrailingTodoMutation），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/serverCallLlmContextHints.ts": {
+      "overview": "Agent 运行时基础设施模块中的「serverCallLlmContextHints」模块，实现 resolveModelExtendParamsForUser、resolveServerCallLlmContextHints 等符号（导出 resolveModelExtendParamsForUser、resolveServerCallLlmContextHints）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/serverCallLlmStreamSink.ts": {
+      "overview": "Agent 运行时基础设施模块中的「serverCallLlmStreamSink」模块，实现 ServerCallLlmStreamSink、createServerCallLlmStreamSink、appendTextPart 等符号（导出 ServerCallLlmStreamSink、createServerCallLlmStreamSink、appendTextPart），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/serverCallLlmTooling.ts": {
+      "overview": "Agent 运行时基础设施模块中的「serverCallLlmTooling」模块，实现 resolveServerCallLlmTooling 等符号（导出 resolveServerCallLlmTooling）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/toolCallHookContext.ts": {
+      "overview": "Agent 运行时基础设施模块中的「toolCallHookContext」模块，实现 buildToolCallHookContext 等符号（导出 buildToolCallHookContext）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/asyncShellPark.ts": {
+      "overview": "Agent 运行时基础设施模块中的「asyncShellPark」模块，实现 parkAsyncShell、runningShellId 等符号（导出 parkAsyncShell、runningShellId）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/buildHost.ts": {
+      "overview": "Agent 运行时基础设施模块中的「buildHost」模块，实现 buildHost 等符号（导出 buildHost）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/dispatchClientTool.ts": {
+      "overview": "Agent 运行时基础设施模块中的「dispatchClientTool」模块，实现 dispatchClientTool、clampTimeout、buildTimeoutResult、buildErrorResult 等符号（导出 dispatchClientTool、clampTimeout、buildTimeoutResult、buildErrorResult）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/executorHelpers.ts": {
+      "overview": "Agent 运行时基础设施模块中的「executorHelpers」模块，实现 log、timing、TOOL_PRICING、TOOL_MAX_RETRIES 等符号（导出 log、timing、TOOL_PRICING、TOOL_MAX_RETRIES），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "utility", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/executors/resolveRunActiveDeviceId.ts": {
+      "overview": "Agent 运行时基础设施模块中的「resolveRunActiveDeviceId」模块，实现 runMayUseDevice、resolveRunActiveDeviceId 等符号（导出 runMayUseDevice、resolveRunActiveDeviceId）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/executors/resolveRunProjectSkills.ts": {
+      "overview": "Agent 运行时基础设施模块中的「resolveRunProjectSkills」模块，实现 resolveRunProjectSkills 等符号（导出 resolveRunProjectSkills），逻辑精简。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/factory.ts": {
+      "overview": "Agent 运行时基础设施模块中的「factory」模块，提供对象的工厂构造逻辑（导出 isRedisAvailable、createAgentStateManager、createStreamEventManager、isQueueModeEnabled）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/formatErrorEventData.ts": {
+      "overview": "Agent 运行时基础设施模块中的「formatErrorEventData」模块，实现 formatErrorEventData、isErrorType 等符号（导出 formatErrorEventData、isErrorType）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/formatErrorForState.ts": {
+      "overview": "Agent 运行时基础设施模块中的「formatErrorForState」模块，实现 formatErrorForState、readErrorBudgetContext、readDispatchErrorContext、readFiniteNumber 等符号（导出 formatErrorForState、readErrorBudgetContext、readDispatchErrorContext、readFiniteNumber）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/gatewayErrorRecord.ts": {
+      "overview": "Agent 运行时基础设施模块中的「gatewayErrorRecord」模块，实现 shouldRecordGatewayError 等符号（导出 shouldRecordGatewayError）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/gatewayEventProjection.ts": {
+      "overview": "Agent 运行时基础设施模块中的「gatewayEventProjection」模块，实现 projectGatewayEventData、toMirroredEvent、projectStreamEndData 等符号（导出 projectGatewayEventData、toMirroredEvent、projectStreamEndData）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/gatewayVisitorRedaction.ts": {
+      "overview": "Agent 运行时基础设施模块中的「gatewayVisitorRedaction」模块，实现 FULL_STRIP_REDACTION、isShareVisitorInit、resolveRedactionFromState、buildPublicInitEventData 等符号（导出 FULL_STRIP_REDACTION、isShareVisitorInit、resolveRedactionFromState、buildPublicInitEventData），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmErrorClassification.ts": {
+      "overview": "Agent 运行时基础设施模块中的「llmErrorClassification」模块，实现 classifyLLMError、ClassifiedLLMError、LLMErrorKind 等符号（导出 classifyLLMError、ClassifiedLLMError、LLMErrorKind），逻辑精简。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmRelay/RelayBatchReader.ts": {
+      "overview": "Agent 运行时基础设施模块中的「RelayBatchReader」模块，实现 RelayBatchReader、parseEntry 等符号（导出 RelayBatchReader、parseEntry）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmRelay/RelayModelRuntime.ts": {
+      "overview": "Agent 运行时基础设施模块中的「RelayModelRuntime」模块，实现 RelayModelRuntime、toSseLines、createAbortError、estimateUsage 等符号（导出 RelayModelRuntime、toSseLines、createAbortError、estimateUsage），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmRelay/clientWait.ts": {
+      "overview": "Agent 运行时基础设施模块中的「clientWait」模块，实现 DEFAULT_LLM_RELAY_CLIENT_WAIT_MS、MIN_CLIENT_LLM_WAIT_REMAINING_MS、CLIENT_WAIT_REVERT_RETRY_DELAYS_MS、resolveClientLlmWaitMs 等符号（导出 DEFAULT_LLM_RELAY_CLIENT_WAIT_MS、MIN_CLIENT_LLM_WAIT_REMAINING_MS、CLIENT_WAIT_REVERT_RETRY_DELAYS_MS、resolveClientLlmWaitMs）。",
+      "sections": [],
+      "tags": ["infrastructure", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmRelay/errors.ts": {
+      "overview": "Agent 运行时基础设施模块中的「errors」模块，实现 createClientLlmExecutorUnavailableError、createClientLlmTimeoutError、createClientLlmExecutorLostError、isClientLlmRelayError 等符号（导出 createClientLlmExecutorUnavailableError、createClientLlmTimeoutError、createClientLlmExecutorLostError、isClientLlmRelayError）。",
+      "sections": [],
+      "tags": ["infrastructure", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmRelay/oneShot.ts": {
+      "overview": "Agent 运行时基础设施模块中的「oneShot」模块，实现 initModelRuntimeForRequest、OneShotRelayRuntime、noClientRequestError 等符号（导出 initModelRuntimeForRequest、OneShotRelayRuntime、noClientRequestError）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmRelay/protocol.ts": {
+      "overview": "Agent 运行时基础设施模块中的「protocol」模块，实现 CLIENT_LLM_WAIT_CAPABILITY、LLM_RELAY_CAPABILITY、LLM_RELAY_LEASE_HEADER、DEFAULT_LLM_RELAY_DEADLINES 等符号（导出 CLIENT_LLM_WAIT_CAPABILITY、LLM_RELAY_CAPABILITY、LLM_RELAY_LEASE_HEADER、DEFAULT_LLM_RELAY_DEADLINES）。",
+      "sections": [],
+      "tags": ["infrastructure", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmRelay/requestScope.ts": {
+      "overview": "Agent 运行时基础设施模块中的「requestScope」模块，实现 readLlmRelayRequest、LlmRelayRequestScope、getLlmRelayRequestScope、runWithLlmRelayRequest 等符号（导出 readLlmRelayRequest、LlmRelayRequestScope、getLlmRelayRequestScope、runWithLlmRelayRequest）。",
+      "sections": [],
+      "tags": ["infrastructure", "class", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmRelay/resolveLlmExecutionSite.ts": {
+      "overview": "Agent 运行时基础设施模块中的「resolveLlmExecutionSite」模块，实现 resolveProviderRelay、resolveLlmExecutionSite 等符号（导出 resolveProviderRelay、resolveLlmExecutionSite）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/messagePersistErrors.ts": {
+      "overview": "Agent 运行时基础设施模块中的「messagePersistErrors」模块，实现 PERSIST_FATAL_MARKER、isMidOperationReferenceMissingError、createConversationParentMissingError、markPersistFatal 等符号（导出 PERSIST_FATAL_MARKER、isMidOperationReferenceMissingError、createConversationParentMissingError、markPersistFatal）。",
+      "sections": [],
+      "tags": ["infrastructure", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/messagePersistence.ts": {
+      "overview": "Agent 运行时基础设施模块中的「messagePersistence」模块，实现 hasNonPersistedMessage 等符号（导出 hasNonPersistedMessage），逻辑精简。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/pgError.ts": {
+      "overview": "Agent 运行时基础设施模块中的「pgError」模块，实现 unwrapPgError、formatPgError、pgErrorType、looksLikePgError 等符号（导出 unwrapPgError、formatPgError、pgErrorType、looksLikePgError）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/redis.ts": {
+      "overview": "Agent 运行时基础设施模块中的「redis」模块，实现 createAgentRuntimeRedisClient、getAgentRuntimeRedisClient、closeAgentRuntimeRedisClient、getRedisUrl 等符号（导出 createAgentRuntimeRedisClient、getAgentRuntimeRedisClient、closeAgentRuntimeRedisClient、getRedisUrl）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/resolveToolTimeout.ts": {
+      "overview": "Agent 运行时基础设施模块中的「resolveToolTimeout」模块，实现 GLOBAL_DEFAULT_TIMEOUT_MS、MIN_TIMEOUT_MS、MAX_TIMEOUT_MS、resolveToolTimeoutMs 等符号（导出 GLOBAL_DEFAULT_TIMEOUT_MS、MIN_TIMEOUT_MS、MAX_TIMEOUT_MS、resolveToolTimeoutMs）。",
+      "sections": [],
+      "tags": ["infrastructure", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/testUtils.ts": {
+      "overview": "Agent 运行时基础设施模块中的「testUtils」模块，提供自动化测试（导出 createMockInner），逻辑精简。",
+      "sections": [],
+      "tags": ["infrastructure", "utility"]
+    },
+    "apps/server/src/modules/AgentRuntime/visibleOutputEnd.ts": {
+      "overview": "Agent 运行时基础设施模块中的「visibleOutputEnd」模块，实现 VISIBLE_OUTPUT_END_PUBLISHED_STEP_INDEX_METADATA_KEY、hasVisibleOutputEndPublished 等符号（导出 VISIBLE_OUTPUT_END_PUBLISHED_STEP_INDEX_METADATA_KEY、hasVisibleOutputEndPublished），逻辑精简。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/router-hono/devtools/handlers/agentTracing.ts": {
+      "overview": "Hono 开发者工具路由中的「agentTracing」模块，实现 agentTracing 等符号（导出 agentTracing），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/devtools/handlers/memoryUserMemoryBenchmarkLocomo.ts": {
+      "overview": "Hono 开发者工具路由中的「memoryUserMemoryBenchmarkLocomo」模块，实现 memoryUserMemoryBenchmarkLocomo 等符号（导出 memoryUserMemoryBenchmarkLocomo）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/devtools/handlers/testPush.ts": {
+      "overview": "Hono 开发者工具路由中的「testPush」模块，提供自动化测试（导出 testPush）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/devtools/index.ts": {
+      "overview": "Hono 开发者工具路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/devtools/middlewares/devOnly.ts": {
+      "overview": "Hono 开发者工具路由中的「devOnly」模块，实现 devOnly 等符号（导出 devOnly），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/casdoor.ts": {
+      "overview": "Hono Webhook 回调路由中的「casdoor」模块，实现 casdoorWebhook 等符号（导出 casdoorWebhook）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/casdoorValidateRequest.ts": {
+      "overview": "Hono Webhook 回调路由中的「casdoorValidateRequest」模块，实现 validateRequest 等符号（导出 validateRequest）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/github.ts": {
+      "overview": "Hono Webhook 回调路由中的「github」模块，实现 githubWebhook、pruneDeliveryLedger 等符号（导出 githubWebhook、pruneDeliveryLedger）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/githubInstall.ts": {
+      "overview": "Hono Webhook 回调路由中的「githubInstall」模块，实现 GITHUB_INSTALL_PATH、githubInstall 等符号（导出 GITHUB_INSTALL_PATH、githubInstall）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/githubSetup.ts": {
+      "overview": "Hono Webhook 回调路由中的「githubSetup」模块，实现 githubSetup、redirectToSettings 等符号（导出 githubSetup、redirectToSettings），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/inbound.ts": {
+      "overview": "Hono Webhook 回调路由中的「inbound」模块，实现 inboundWebhookBodyLimit、inboundWebhook 等符号（导出 inboundWebhookBodyLimit、inboundWebhook），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/linearCallback.ts": {
+      "overview": "Hono Webhook 回调路由中的「linearCallback」模块，实现 LINEAR_SETTINGS_PATH、linearCallback、redirectToSettings 等符号（导出 LINEAR_SETTINGS_PATH、linearCallback、redirectToSettings）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/linearInstall.ts": {
+      "overview": "Hono Webhook 回调路由中的「linearInstall」模块，实现 linearInstall 等符号（导出 linearInstall）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/logto.ts": {
+      "overview": "Hono Webhook 回调路由中的「logto」模块，实现 logtoWebhook 等符号（导出 logtoWebhook）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/logtoValidateRequest.ts": {
+      "overview": "Hono Webhook 回调路由中的「logtoValidateRequest」模块，实现 validateRequest 等符号（导出 validateRequest）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/memoryExtraction.ts": {
+      "overview": "Hono Webhook 回调路由中的「memoryExtraction」模块，实现 memoryExtractionWebhook 等符号（导出 memoryExtractionWebhook）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/memoryExtractionBenchmarkLocomo.ts": {
+      "overview": "Hono Webhook 回调路由中的「memoryExtractionBenchmarkLocomo」模块，实现 memoryExtractionBenchmarkLocomo、normalizeLayers 等符号（导出 memoryExtractionBenchmarkLocomo、normalizeLayers）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/memoryUserMemoryChatTopicCancel.ts": {
+      "overview": "Hono Webhook 回调路由中的「memoryUserMemoryChatTopicCancel」模块，实现 memoryUserMemoryChatTopicCancel、getWorkflowClient、initMemoryExtractionMetadata 等符号（导出 memoryUserMemoryChatTopicCancel、getWorkflowClient、initMemoryExtractionMetadata）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/memoryUserMemoryConsolidation.ts": {
+      "overview": "Hono Webhook 回调路由中的「memoryUserMemoryConsolidation」模块，实现 memoryUserMemoryConsolidation 等符号（导出 memoryUserMemoryConsolidation）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/memoryUserMemoryPersonaUpdateWriting.ts": {
+      "overview": "Hono Webhook 回调路由中的「memoryUserMemoryPersonaUpdateWriting」模块，实现 memoryUserMemoryPersonaUpdateWriting、normalizeUserPersonaPayload 等符号（导出 memoryUserMemoryPersonaUpdateWriting、normalizeUserPersonaPayload）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/music.ts": {
+      "overview": "Hono Webhook 回调路由中的「music」模块，实现 musicWebhook 等符号（导出 musicWebhook），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/handlers/video.ts": {
+      "overview": "Hono Webhook 回调路由中的「video」模块，实现 videoWebhook、safeCompare 等符号（导出 videoWebhook、safeCompare），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/webhooks/index.ts": {
+      "overview": "Hono Webhook 回调路由中的「index」模块，聚合导出该模块的公共接口。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/webhooks/middlewares/memoryWebhookAuth.ts": {
+      "overview": "Hono Webhook 回调路由中的「memoryWebhookAuth」模块，实现生命周期钩子逻辑（导出 memoryWebhookAuth），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/operationReadGuard.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「operationReadGuard」模块，实现 assertOperationVisibleToCaller、assertOperationStreamReadable、isOperationOwnedByAnotherUser、operationNotFound 等符号（导出 assertOperationVisibleToCaller、assertOperationStreamReadable、isOperationOwnedByAnotherUser、operationNotFound）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/resourceConfigGuard.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「resourceConfigGuard」模块，实现 getResourceConfigAccess、redactAgentConfig、redactGroupConfig、getSingleResourceConfigAccess 等符号（导出 getResourceConfigAccess、redactAgentConfig、redactGroupConfig、getSingleResourceConfigAccess）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/sidebarPin.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「sidebarPin」模块，实现 MAX_SIDEBAR_PINNED_ITEMS、TEAM_PIN_FORBIDDEN_MESSAGE、assertCanWriteTeamPin、releasePrivatePin 等符号（导出 MAX_SIDEBAR_PINNED_ITEMS、TEAM_PIN_FORBIDDEN_MESSAGE、assertCanWriteTeamPin、releasePrivatePin）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/_helpers/workspaceAgentGuard.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「workspaceAgentGuard」模块，实现 getWorkspaceAgentParentGroupIds、getWorkspaceGroupVirtualAgentIds、assertCanUseWorkspaceAgent 等符号（导出 getWorkspaceAgentParentGroupIds、getWorkspaceGroupVirtualAgentIds、assertCanUseWorkspaceAgent）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agent/config.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「config」模块，集中管理模块配置（导出 configRouter、getAgentPermissionPolicyPatch、stripAgentPermissionPolicies、protectAgentConfig）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agent/editLock.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「editLock」模块，实现 editLockRouter 等符号（导出 editLockRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agent/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 AgentRouteResolution、agentRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/agent/knowledge.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「knowledge」模块，实现 knowledgeRouter 等符号（导出 knowledgeRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agent/lifecycle.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「lifecycle」模块，实现 lifecycleRouter 等符号（导出 lifecycleRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agent/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 agentProcedure 等符号（导出 agentProcedure），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agent/routing.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「routing」模块，实现 routingRouter 等符号（导出 routingRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agent/transfer.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「transfer」模块，实现 transferRouter、runAllPostCommit 等符号（导出 transferRouter、runAllPostCommit），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agent/visibility.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「visibility」模块，实现 visibilityRouter 等符号（导出 visibilityRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentGroup/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 agentGroupRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/agentGroup/lifecycle.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「lifecycle」模块，实现 lifecycleRouter 等符号（导出 lifecycleRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentGroup/lock.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「lock」模块，实现 lockRouter 等符号（导出 lockRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentGroup/members.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「members」模块，实现 membersRouter 等符号（导出 membersRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentGroup/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 PERMISSION_WRITE_CONCURRENCY、agentGroupProcedure、agentGroupProcedureWrite、agentMemberInputSchema 等符号（导出 PERMISSION_WRITE_CONCURRENCY、agentGroupProcedure、agentGroupProcedureWrite、agentMemberInputSchema）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/agentGroup/query.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「query」模块，实现 queryRouter、resourceConfigGuardCtx、getGroupConfigAccess、protectGroupMemberConfigs 等符号（导出 queryRouter、resourceConfigGuardCtx、getGroupConfigAccess、protectGroupMemberConfigs）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentGroup/transfer.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「transfer」模块，实现 transferRouter 等符号（导出 transferRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentGroup/visibility.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「visibility」模块，实现 applyGroupAccessLevel、visibilityRouter 等符号（导出 applyGroupAccessLevel、visibilityRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/home.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「home」模块，实现 homeRouter 等符号（导出 homeRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/resourcePermission.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「resourcePermission」模块，实现 resourcePermissionRouter、loadManageableResource 等符号（导出 resourcePermissionRouter、loadManageableResource），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/getMessagesPageSize.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「getMessagesPageSize」模块，实现 MAX_GET_MESSAGES_PAGE_SIZE、getMessagesPageSizeSchema 等符号（导出 MAX_GET_MESSAGES_PAGE_SIZE、getMessagesPageSizeSchema），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/messagesByCursor.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「messagesByCursor」模块，实现 messagesByCursorInputSchema、readMessagesByCursor 等符号（导出 messagesByCursorInputSchema、readMessagesByCursor）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/projectSharedTopicMessages.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「projectSharedTopicMessages」模块，实现 projectSharedTopicMessages、projectError、projectAssistantContentBlock、projectMessage 等符号（导出 projectSharedTopicMessages、projectError、projectAssistantContentBlock、projectMessage）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/resolveContext.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「resolveContext」模块，实现 resolveContext、resolveAgentIdFromSession、resolveContextWithAgentId、batchResolveAgentIdFromSessions 等符号（导出 resolveContext、resolveAgentIdFromSession、resolveContextWithAgentId、batchResolveAgentIdFromSessions）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/_helpers/shareVisitorTargetGuard.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「shareVisitorTargetGuard」模块，实现 assertCreatorMessageTargets、assertCreatorTopicTargets、assertNoVisitorTargets 等符号（导出 assertCreatorMessageTargets、assertCreatorTopicTargets、assertNoVisitorTargets）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/topicCommentAccess.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「topicCommentAccess」模块，实现 assertTopicCommentReadAccess 等符号（导出 assertTopicCommentReadAccess）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/topicPreviews.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「topicPreviews」模块，实现 topicPreviewsInputSchema、readTopicPreviews、skipped、isFinalAnswer 等符号（导出 topicPreviewsInputSchema、readTopicPreviews、skipped、isFinalAnswer）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_schema/context.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「context」模块，实现 conversationContextSchema、basicContextSchema 等符号（导出 conversationContextSchema、basicContextSchema），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/message.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「message」模块，实现 messageRouter、guardCtx 等符号（导出 messageRouter、guardCtx），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/projectWorkingDirectory.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「projectWorkingDirectory」模块，实现 projectWorkingDirectoryRouter、redactAgentDevicePins 等符号（导出 projectWorkingDirectoryRouter、redactAgentDevicePins），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/session.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「session」模块，实现 sessionRouter 等符号（导出 sessionRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/topic/create.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「create」模块，实现 createRouter 等符号（导出 createRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/topic/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 topicRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/topic/operationReads.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「operationReads」模块，实现 operationReadRouter 等符号（导出 operationReadRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/topic/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 guardCtx、topicProcedure、topicSearchProcedure 等符号（导出 guardCtx、topicProcedure、topicSearchProcedure）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/topic/queries.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「queries」模块，实现 queryRouter 等符号（导出 queryRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/topic/remove.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「remove」模块，实现 removeRouter 等符号（导出 removeRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/topic/share.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「share」模块，实现 shareRouter、isWorkspaceTopicOwner、resolveTopicShareAgent、assertCanManageTopicShare 等符号（导出 shareRouter、isWorkspaceTopicOwner、resolveTopicShareAgent、assertCanManageTopicShare），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/topic/transcript.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「transcript」模块，实现 topicTranscriptInput、readTopicTranscript 等符号（导出 topicTranscriptInput、readTopicTranscript）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/topic/update.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「update」模块，实现 updateRouter 等符号（导出 updateRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/topicComment.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「topicComment」模块，实现 topicCommentRouter、forbidden、assertPermission、canUseTopicCommentTargets 等符号（导出 topicCommentRouter、forbidden、assertPermission、canUseTopicCommentTargets），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/benchmarkStandard.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「benchmarkStandard」模块，实现 benchmarkJudgeSchema、benchmarkProtocolSchema、benchmarkProtocolOf、assertNewBenchmarkStandard 等符号（导出 benchmarkJudgeSchema、benchmarkProtocolSchema、benchmarkProtocolOf、assertNewBenchmarkStandard）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/agentEval/benchmarks.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「benchmarks」模块，实现 benchmarkRouter 等符号（导出 benchmarkRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/connectorBindings.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「connectorBindings」模块，实现 validateEvalConnectorBindings 等符号（导出 validateEvalConnectorBindings），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/connectors.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「connectors」模块，实现 evalConnectorRouter、toManagementRecord、toStoredManagementRecord、mapEditError 等符号（导出 evalConnectorRouter、toManagementRecord、toStoredManagementRecord、mapEditError），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/constants.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「constants」模块，集中定义模块常量（导出 RUN_ENRICHMENT_CONCURRENCY），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/datasetConnections.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「datasetConnections」模块，实现 datasetConnectionRouter、mapBindingError 等符号（导出 datasetConnectionRouter、mapBindingError）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/datasetPackageSchema.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「datasetPackageSchema」模块，实现 datasetPackageSchema、validateDatasetPackage 等符号（导出 datasetPackageSchema、validateDatasetPackage），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/datasetPackages.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「datasetPackages」模块，实现 readDatasetPackageUpload、parseDatasetPackage、previewDatasetPackage、importDatasetPackageProcedure 等符号（导出 readDatasetPackageUpload、parseDatasetPackage、previewDatasetPackage、importDatasetPackageProcedure）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/agentEval/datasets.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「datasets」模块，实现 datasetRouter、assertWithinParseLimit、isRetryableParseFailure、toParseRequestError 等符号（导出 datasetRouter、assertWithinParseLimit、isRetryableParseFailure、toParseRequestError），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/environments.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「environments」模块，实现 environmentRouter、redacted 等符号（导出 environmentRouter、redacted）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/experiments.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「experiments」模块，实现 experimentRouter 等符号（导出 experimentRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 agentEvalRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/agentEval/lobeBenchMembership.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「lobeBenchMembership」模块，实现 assertDatasetMove、assertDatasetDeletable、prepareBenchmarkDeletion、isLobeBench 等符号（导出 assertDatasetMove、assertDatasetDeletable、prepareBenchmarkDeletion、isLobeBench）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 agentEvalProcedure、agentEvalProcedureWrite 等符号（导出 agentEvalProcedure、agentEvalProcedureWrite）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/runs.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「runs」模块，实现 runRouter 等符号（导出 runRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEval/schemas.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「schemas」模块，实现 rubricTypeSchema、evalConfigSchema、evalCaseAgentConfigSchema、evalConnectorBindingSchema 等符号（导出 rubricTypeSchema、evalConfigSchema、evalCaseAgentConfigSchema、evalConnectorBindingSchema）。",
+      "sections": [],
+      "tags": ["api-route", "type-definition", "barrel"]
+    },
+    "apps/server/src/routers/lambda/agentEval/testCases.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「testCases」模块，提供自动化测试（导出 testCaseRouter、attachEnvironments），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentEvalExternal.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentEvalExternal」模块，实现 resolveExpectedTotalCases、resolveRunStatus、agentEvalExternalRouter、toIsoString 等符号（导出 resolveExpectedTotalCases、resolveRunStatus、agentEvalExternalRouter、toIsoString），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/evalRunConfig.schema.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「evalRunConfig.schema」模块，定义请求与响应的数据结构及校验规则（导出 evalCaseSelectionSchema、evalRunChatConfigSchema、evalRunModelParamsSchema、evalRunInputConfigSchema）。",
+      "sections": [],
+      "tags": ["api-route", "type-definition", "barrel"]
+    },
+    "apps/server/src/router-hono/acceptance-review/auth.ts": {
+      "overview": "Hono 验收评审路由中的「auth」模块，实现 reviewAuth、requestOrigin 等符号（导出 reviewAuth、requestOrigin）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/acceptance-review/data.ts": {
+      "overview": "Hono 验收评审路由中的「data」模块，实现 latestRound、findProfile、commentBelongsTo、uploadScreenshot 等符号（导出 latestRound、findProfile、commentBelongsTo、uploadScreenshot）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/router-hono/acceptance-review/errors.ts": {
+      "overview": "Hono 验收评审路由中的「errors」模块，实现 reviewError、handleReviewError 等符号（导出 reviewError、handleReviewError）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/acceptance-review/events.ts": {
+      "overview": "Hono 验收评审路由中的「events」模块，实现 streamEvents 等符号（导出 streamEvents）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/acceptance-review/extension.ts": {
+      "overview": "Hono 验收评审路由中的「extension」模块，实现 extensionAuth、getExtensionTargets、mintExtensionToken、memberWorkspaceIds 等符号（导出 extensionAuth、getExtensionTargets、mintExtensionToken、memberWorkspaceIds），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/acceptance-review/handlers.ts": {
+      "overview": "Hono 验收评审路由中的「handlers」模块，处理 HTTP 请求并调用领域逻辑（导出 getSession、listComments、createComment、setResolved）。",
+      "sections": [],
+      "tags": ["api-route", "api-handler", "barrel"]
+    },
+    "apps/server/src/router-hono/acceptance-review/inbox.ts": {
+      "overview": "Hono 验收评审路由中的「inbox」模块，实现 getExtensionInbox、latestRunTime、createSiteLookup、describeRound 等符号（导出 getExtensionInbox、latestRunTime、createSiteLookup、describeRound）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/acceptance-review/index.ts": {
+      "overview": "Hono 验收评审路由中的「index」模块，聚合导出该模块的公共接口。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/acceptance-review/mapping.ts": {
+      "overview": "Hono 验收评审路由中的「mapping」模块，实现 toReviewComment、toReviewThreads 等符号（导出 toReviewComment、toReviewThreads）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/acceptance-review/parseBody.ts": {
+      "overview": "Hono 验收评审路由中的「parseBody」模块，实现 parseBody 等符号（导出 parseBody），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/acceptance-review/reviewMapping.ts": {
+      "overview": "Hono 验收评审路由中的「reviewMapping」模块，实现 loadAuthors、screenshotResolver、toMarkDto、toReviewDto 等符号（导出 loadAuthors、screenshotResolver、toMarkDto、toReviewDto）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/router-hono/acceptance-review/reviews.ts": {
+      "overview": "Hono 验收评审路由中的「reviews」模块，实现 reviewScope、describeReview、listReviews、startReview 等符号（导出 reviewScope、describeReview、listReviews、startReview），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/router-hono/acceptance-review/sites.ts": {
+      "overview": "Hono 验收评审路由中的「sites」模块，实现 getSiteInfo、recordSiteBeacon 等符号（导出 getSiteInfo、recordSiteBeacon），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/device/handlers/managedDeviceToken.ts": {
+      "overview": "Hono 设备网关路由中的「managedDeviceToken」模块，实现 NO_STORE、managedDeviceToken 等符号（导出 NO_STORE、managedDeviceToken）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/device/index.ts": {
+      "overview": "Hono 设备网关路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/standalone.ts": {
+      "overview": "Hono HTTP 路由中的「standalone」模块，实现 resolvePort、createRequest、writeResponse、closePreviousServer 等符号（导出 resolvePort、createRequest、writeResponse、closePreviousServer）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/projectConstraintErrors.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「projectConstraintErrors」模块，实现 rethrowDuplicateProjectField 等符号（导出 rethrowDuplicateProjectField），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_schema/environment.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「environment」模块，实现 configurationSchema、newConfigurationSchema 等符号（导出 configurationSchema、newConfigurationSchema）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/environment.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「environment」模块，实现 environmentProcedures、environmentRouter 等符号（导出 environmentProcedures、environmentRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/project.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「project」模块，实现 projectRouter、isWorkspaceAdmin、isWorkspaceViewer、requireResult 等符号（导出 projectRouter、isWorkspaceAdmin、isWorkspaceViewer、requireResult），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/cleanup.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「cleanup」模块，实现 MAX_DELETE_PATHS、visibleAnalysis、cleanupRouter 等符号（导出 MAX_DELETE_PATHS、visibleAnalysis、cleanupRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/constraintErrors.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「constraintErrors」模块，实现 getPostgresErrorField、rethrowDuplicateEnvironmentName、isDuplicateInstanceDirectory、rethrowDuplicateInstanceDirectory 等符号（导出 getPostgresErrorField、rethrowDuplicateEnvironmentName、isDuplicateInstanceDirectory、rethrowDuplicateInstanceDirectory）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/download.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「download」模块，实现 driveDownloadTopicId、downloadRouter、copyProcedure 等符号（导出 driveDownloadTopicId、downloadRouter、copyProcedure）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/driveScope.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「driveScope」模块，实现 isFolderOccupied、assertFolderFree、resolveInstanceDrive、assertNotLeftOnPublicDrive 等符号（导出 isFolderOccupied、assertFolderFree、resolveInstanceDrive、assertNotLeftOnPublicDrive）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/files.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「files」模块，实现 MAX_FILE_CONTENT_BYTES、fileContentSchema、filesRouter 等符号（导出 MAX_FILE_CONTENT_BYTES、fileContentSchema、filesRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 sandboxStorageRouter）。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/instanceBuild.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「instanceBuild」模块，实现 instanceBuildRouter 等符号（导出 instanceBuildRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/instanceOperations.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「instanceOperations」模块，实现 isBuildable、createDerivedInstance、deleteInstanceSnapshot 等符号（导出 isBuildable、createDerivedInstance、deleteInstanceSnapshot）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/instances.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「instances」模块，实现 MANAGEMENT_TOPIC_ID、instancesRouter 等符号（导出 MANAGEMENT_TOPIC_ID、instancesRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/legacyEnvironment.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「legacyEnvironment」模块，实现 legacyEnvironmentRouter 等符号（导出 legacyEnvironmentRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 WORKSPACE_ERROR_CODES、mapStorageError、storageClaimProcedure、entitledProcedure 等符号（导出 WORKSPACE_ERROR_CODES、mapStorageError、storageClaimProcedure、entitledProcedure）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/schemas.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「schemas」模块，实现 relativePathSchema、topicIdSchema、nameSchema、idSchema 等符号（导出 relativePathSchema、topicIdSchema、nameSchema、idSchema）。",
+      "sections": [],
+      "tags": ["api-route", "type-definition", "barrel"]
+    },
+    "apps/server/src/routers/lambda/sandboxStorage/storage.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「storage」模块，实现 storageRouter 等符号（导出 storageRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/sharedGoalAcceptances.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「sharedGoalAcceptances」模块，实现 readSharedGoalAcceptances 等符号（导出 readSharedGoalAcceptances）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/sharedGoalView.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「sharedGoalView」模块，实现 buildSharedGoalView 等符号（导出 buildSharedGoalView）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goal/configuration.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「configuration」模块，集中管理模块配置（导出 configurationRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goal/creation.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「creation」模块，实现 creationRouter、applyCreatedTaskModel、bindTopicResponse 等符号（导出 creationRouter、applyCreatedTaskModel、bindTopicResponse），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goal/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 goalRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/goal/lifecycle.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「lifecycle」模块，实现 lifecycleRouter 等符号（导出 lifecycleRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goal/marks.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「marks」模块，实现 markRouter、mapMarkError、markServiceFor 等符号（导出 markRouter、mapMarkError、markServiceFor）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goal/objective.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「objective」模块，实现 objectiveRouter、mapObjectiveError、objectiveServiceFor 等符号（导出 objectiveRouter、mapObjectiveError、objectiveServiceFor）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goal/planning.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「planning」模块，实现 planningRouter 等符号（导出 planningRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goal/reads.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「reads」模块，实现 readRouter、encodeEventCursor、decodeEventCursor、readPlanContext 等符号（导出 readRouter、encodeEventCursor、decodeEventCursor、readPlanContext），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goal/runOperation.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「runOperation」模块，实现 goalRunOperationProcedure 等符号（导出 goalRunOperationProcedure）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goal/subscriptions.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「subscriptions」模块，实现 subscriptionRouter 等符号（导出 subscriptionRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goal/transfer.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「transfer」模块，实现 transferRouter 等符号（导出 transferRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goalGraphEdit.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「goalGraphEdit」模块，实现 goalGraphEditProcedures 等符号（导出 goalGraphEditProcedures）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/goalProcedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「goalProcedures」模块，实现 goalProcedure、goalWriteProcedure、idInput、mapGoalError 等符号（导出 goalProcedure、goalWriteProcedure、idInput、mapGoalError）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/goalShare.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「goalShare」模块，实现 goalShareRouter、requireManageableGoal 等符号（导出 goalShareRouter、requireManageableGoal）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentQuota.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentQuota」模块，实现 agentQuotaRouter、deviceRowIdOf、requireDeviceRowId、requireVisibleAccount 等符号（导出 agentQuotaRouter、deviceRowIdOf、requireDeviceRowId、requireVisibleAccount），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/device/agents.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agents」模块，实现 agentsRouter 等符号（导出 agentsRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/device/git.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「git」模块，实现 gitRouter、requireDeviceAnswer 等符号（导出 gitRouter、requireDeviceAnswer），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/device/guards.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「guards」模块，实现 clientIdentitySourceSchema、parseReportedIdentitySource、assertNotManagedDevice、toRegistrationError 等符号（导出 clientIdentitySourceSchema、parseReportedIdentitySource、assertNotManagedDevice、toRegistrationError）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/device/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 deviceRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/device/managedDeviceRemoval.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「managedDeviceRemoval」模块，实现 reportManagedDevicesRemoved 等符号（导出 reportManagedDevicesRemoved），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/device/operate.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「operate」模块，实现 operateRouter、assertTunnelDeviceWritable、relayTerminal、buildTunnelOpenUrl 等符号（导出 operateRouter、assertTunnelDeviceWritable、relayTerminal、buildTunnelOpenUrl），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/device/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 deviceProcedure 等符号（导出 deviceProcedure），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/device/projectFiles.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「projectFiles」模块，实现 projectFilesRouter、resolveAgentClaudeMemoryEnv 等符号（导出 projectFilesRouter、resolveAgentClaudeMemoryEnv），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/device/registry.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「registry」模块，实现 MANAGED_PHASES_TIMEOUT_MS、registryRouter、loadManagedPhases、loadTopicUsers 等符号（导出 MANAGED_PHASES_TIMEOUT_MS、registryRouter、loadManagedPhases、loadTopicUsers），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/device/workspace.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「workspace」模块，实现 workspaceRouter、assertDeviceNotBoundToFixedAgent 等符号（导出 workspaceRouter、assertDeviceNotBoundToFixedAgent），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/deviceBoundAgents.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「deviceBoundAgents」模块，实现 selectEffectivelyBoundAgents、loadDeviceBoundAgents、selectAgentDeviceBindings、loadAgentDeviceBindings 等符号（导出 selectEffectivelyBoundAgents、loadDeviceBoundAgents、selectAgentDeviceBindings、loadAgentDeviceBindings）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/deviceWorkingDirs.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「deviceWorkingDirs」模块，实现 preserveWorkspaceCache、WORKING_DIRS_MAX、upsertWorkingDir 等符号（导出 preserveWorkspaceCache、WORKING_DIRS_MAX、upsertWorkingDir）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/deviceWorkspaceWorkingDirs.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「deviceWorkspaceWorkingDirs」模块，实现 workspaceDeviceWorkingDirProcedures 等符号（导出 workspaceDeviceWorkingDirProcedures）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/services/agentDocumentVfs/index.ts": {
+      "overview": "Agent 文档虚拟文件系统服务入口中的「index」模块，聚合导出该模块的公共接口（导出 AgentDocumentVfsService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/agentDocuments/index.ts": {
+      "overview": "Agent 文档服务入口中的「index」模块，聚合导出该模块的公共接口（导出 AgentDocumentsService、canHoldChildren），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/editLock/index.ts": {
+      "overview": "领域服务 editLock 入口中的「index」模块，聚合导出该模块的公共接口（导出 EDIT_LOCK_TTL_SECONDS、EditLockService、lockKey、parseStoredLock），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/file/index.ts": {
+      "overview": "领域服务 file 入口中的「index」模块，聚合导出该模块的公共接口（导出 getFileProxyUrl、FileService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/resourceEvents/index.ts": {
+      "overview": "领域服务 resourceEvents 入口中的「index」模块，聚合导出该模块的公共接口（导出 ReceivedResourceEvent、ResourceEvent、ResourceRef、ResourceType）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/task/index.ts": {
+      "overview": "领域服务 task 入口中的「index」模块，聚合导出该模块的公共接口（导出 UpdateStatusCascadeResult、UpdateStatusResult、isTaskRunStarting、TaskService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/taskResultBridge/index.ts": {
+      "overview": "任务结果桥接服务入口中的「index」模块，聚合导出该模块的公共接口（导出 TaskResultBridgeService、normalizeReason、truncate、renderHandoff），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/taskReview/index.ts": {
+      "overview": "任务评审服务入口中的「index」模块，聚合导出该模块的公共接口（导出 TaskReviewService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/taskRunner/index.ts": {
+      "overview": "任务执行服务入口中的「index」模块，聚合导出该模块的公共接口（导出 TaskRunnerService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/trash/index.ts": {
+      "overview": "领域服务 trash 入口中的「index」模块，聚合导出该模块的公共接口（导出 TrashRestoreError、trashTasksInTransaction、TrashService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/routers/lambda/_helpers/clientToolSyncInputs.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「clientToolSyncInputs」模块，实现 toClientToolSyncInputs 等符号（导出 toClientToolSyncInputs）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/cloudMcpCaller.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「cloudMcpCaller」模块，实现 resolveRequestCloudMcpCaller 等符号（导出 resolveRequestCloudMcpCaller）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/connectorCallContext.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「connectorCallContext」模块，实现 resolveRequestToolCallReporter、withRequestConnectorCallers 等符号（导出 resolveRequestToolCallReporter、withRequestConnectorCallers）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/connectorDeviceBinding.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「connectorDeviceBinding」模块，实现 assertConnectorDeviceBindingAllowed、assertBoundDeviceOperable 等符号（导出 assertConnectorDeviceBindingAllowed、assertBoundDeviceOperable）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/connectorManagePolicy.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「connectorManagePolicy」模块，实现 isWorkspaceConnectorAdmin、getConnectorMemberManage、canManageWorkspaceConnectors、assertConnectorMaintainable 等符号（导出 isWorkspaceConnectorAdmin、getConnectorMemberManage、canManageWorkspaceConnectors、assertConnectorMaintainable）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/_helpers/connectorToolPermission.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「connectorToolPermission」模块，实现 resolveDefaultPermission、resolveConnectorToolPermission、requiresApproval 等符号（导出 resolveDefaultPermission、resolveConnectorToolPermission、requiresApproval），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/requestFileService.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「requestFileService」模块，封装可复用的领域业务逻辑（导出 resolveRequestFileService），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/upsertConnectorEntry.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「upsertConnectorEntry」模块，实现 upsertConnectorEntry 等符号（导出 upsertConnectorEntry）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/composio.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「composio」模块，实现 composioRouter、assertComposioRowManageable、assertSupportedComposioApp、upsertComposioConnector 等符号（导出 composioRouter、assertComposioRowManageable、assertSupportedComposioApp、upsertComposioConnector），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/connector/accounts.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「accounts」模块，实现 connectorAccountProcedures、findAccountConnector 等符号（导出 connectorAccountProcedures、findAccountConnector），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/connector/agentScope.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentScope」模块，实现 connectorAgentScopeRouter 等符号（导出 connectorAgentScopeRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/connector/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 connectorRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/connector/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 connectorProcedure、connectorWriteProcedure 等符号（导出 connectorProcedure、connectorWriteProcedure）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/async/caller.ts": {
+      "overview": "异步任务 API 路由中的「caller」模块，实现 createAsyncServerClient、createAsyncCaller、helperFunc 等符号（导出 createAsyncServerClient、createAsyncCaller、helperFunc）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/async/contentPolicyError.ts": {
+      "overview": "异步任务 API 路由中的「contentPolicyError」模块，实现 CONTENT_POLICY_ERROR_MESSAGE、getContentPolicyErrorMessage、getErrorCode、getErrorMessage 等符号（导出 CONTENT_POLICY_ERROR_MESSAGE、getContentPolicyErrorMessage、getErrorCode、getErrorMessage），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/async/document.ts": {
+      "overview": "异步任务 API 路由中的「document」模块，实现 documentRouter 等符号（导出 documentRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/async/file.ts": {
+      "overview": "异步任务 API 路由中的「file」模块，实现 fileRouter、withParseSlot、resolveWorkspaceIdFromFile 等符号（导出 fileRouter、withParseSlot、resolveWorkspaceIdFromFile），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/async/image.ts": {
+      "overview": "异步任务 API 路由中的「image」模块，实现 imageRouter、checkAbortSignal 等符号（导出 imageRouter、checkAbortSignal），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/async/imageError.ts": {
+      "overview": "异步任务 API 路由中的「imageError」模块，实现 categorizeImageGenerationError、getUpstreamErrorMessage 等符号（导出 categorizeImageGenerationError、getUpstreamErrorMessage）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/async/index.ts": {
+      "overview": "异步任务 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 asyncRouter、UnifiedAsyncCaller、createAsyncCaller、createAsyncServerClient），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point", "barrel"]
+    },
+    "apps/server/src/routers/async/linear.ts": {
+      "overview": "异步任务 API 路由中的「linear」模块，实现 linearRouter 等符号（导出 linearRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/async/music.ts": {
+      "overview": "异步任务 API 路由中的「music」模块，实现 MUSIC_POLL_INTERVAL_MS、MUSIC_POLL_MAX_CONSECUTIVE_ERRORS、pollMusicUntilCompletion、musicRouter 等符号（导出 MUSIC_POLL_INTERVAL_MS、MUSIC_POLL_MAX_CONSECUTIVE_ERRORS、pollMusicUntilCompletion、musicRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route", "class", "barrel"]
+    },
+    "apps/server/src/routers/async/ragEval.ts": {
+      "overview": "异步任务 API 路由中的「ragEval」模块，实现 ragEvalRouter 等符号（导出 ragEvalRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/async/video.ts": {
+      "overview": "异步任务 API 路由中的「video」模块，实现 videoRouter、checkAbortSignal、pollUntilCompletion 等符号（导出 videoRouter、checkAbortSignal、pollUntilCompletion），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/market/agent.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agent」模块，实现 agentRouter、generateMarketIdentifier、fetchMarketUserInfo、buildMarketAuthHeaders 等符号（导出 agentRouter、generateMarketIdentifier、fetchMarketUserInfo、buildMarketAuthHeaders），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/market/agentGroup.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentGroup」模块，实现 agentGroupRouter、generateMarketIdentifier、fetchMarketUserInfo、withActingAccountHeader 等符号（导出 agentGroupRouter、generateMarketIdentifier、fetchMarketUserInfo、withActingAccountHeader），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/market/creds.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「creds」模块，实现 credsRouter、mapMarketShareError、shareTarget 等符号（导出 credsRouter、mapMarketShareError、shareTarget），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/market/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 marketRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/market/marketError.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「marketError」模块，实现 mapMarketError 等符号（导出 mapMarketError）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/market/oidc.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「oidc」模块，实现 oidcRouter 等符号（导出 oidcRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/market/skill.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「skill」模块，实现 skillRouter 等符号（导出 skillRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/market/social.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「social」模块，实现 socialRouter 等符号（导出 socialRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/market/socialProfile.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「socialProfile」模块，实现 socialProfileRouter 等符号（导出 socialProfileRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/market/user.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「user」模块，实现 userRouter 等符号（导出 userRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/messenger/agentScope.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「agentScope」模块，实现 isWorkspaceFeatureEnabled、assertWorkspaceFeatureEnabled、resolveAuthorizedAgentScope 等符号（导出 isWorkspaceFeatureEnabled、assertWorkspaceFeatureEnabled、resolveAuthorizedAgentScope）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/messenger/bindingOptions.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「bindingOptions」模块，实现 bindingOptionsRouter 等符号（导出 bindingOptionsRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/messenger/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 messengerRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/messenger/installations.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「installations」模块，实现 installationsRouter、extractSlackAuthErrorCode、reconcileSlackInstallation 等符号（导出 installationsRouter、extractSlackAuthErrorCode、reconcileSlackInstallation）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/messenger/linkToken.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「linkToken」模块，实现 linkTokenRouter、maskEmail、notifyLinkSuccess 等符号（导出 linkTokenRouter、maskEmail、notifyLinkSuccess），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/messenger/links.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「links」模块，实现 linksRouter 等符号（导出 linksRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/messenger/linq.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「linq」模块，实现 linqRouter 等符号（导出 linqRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/messenger/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 messengerProcedure、messengerWriteProcedure 等符号（导出 messengerProcedure、messengerWriteProcedure），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/messenger/push.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「push」模块，实现 pushRouter 等符号（导出 pushRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/messenger/wechat.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「wechat」模块，实现 disconnectWechatAccountLink、wechatRouter 等符号（导出 disconnectWechatAccountLink、wechatRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/verify/criteria.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「criteria」模块，实现 criteriaRouter 等符号（导出 criteriaRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/verify/execution.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「execution」模块，实现 executionRouter 等符号（导出 executionRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/verify/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 verifyRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/verify/ingest.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「ingest」模块，实现 ingestRouter、statusForVerdict、resolveRunByOperation 等符号（导出 ingestRouter、statusForVerdict、resolveRunByOperation），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/verify/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 verifyProcedure、verifyWriteProcedure、resolveVerifyRun、resolveCheckResult 等符号（导出 verifyProcedure、verifyWriteProcedure、resolveVerifyRun、resolveCheckResult）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/verify/reports.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「reports」模块，实现 reportsRouter 等符号（导出 reportsRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/verify/runs.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「runs」模块，实现 runsRouter、omitUndefined、withScenarioContext 等符号（导出 runsRouter、omitUndefined、withScenarioContext），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/verify/schemas.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「schemas」模块，实现 verifierTypeSchema、onFailSchema、modelConfigSchema、verdictSchema 等符号（导出 verifierTypeSchema、onFailSchema、modelConfigSchema、verdictSchema），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "type-definition", "barrel"]
+    },
+    "apps/server/src/routers/lambda/verifyRunReport.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「verifyRunReport」模块，实现 verifyRunReportProcedures、findReadableVerifyRun 等符号（导出 verifyRunReportProcedures、findReadableVerifyRun）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/userMemories/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 userMemoriesRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/userMemories/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 normalizeMemoryEffort、memoryProcedure、memorySearchProcedure、memoryWriteProcedure 等符号（导出 normalizeMemoryEffort、memoryProcedure、memorySearchProcedure、memoryWriteProcedure）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/userMemories/query.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「query」模块，实现 queryRouter 等符号（导出 queryRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/userMemories/reEmbed.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「reEmbed」模块，实现 reEmbedRouter、combineConditions、normalizeEmbeddable 等符号（导出 reEmbedRouter、combineConditions、normalizeEmbeddable），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/userMemories/search.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「search」模块，实现 searchRouter、searchUserMemories 等符号（导出 searchRouter、searchUserMemories）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/userMemories/toolWrite.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「toolWrite」模块，实现 toolWriteRouter、createEmbedder 等符号（导出 toolWriteRouter、createEmbedder），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/userMemories/utils.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「utils」模块，提供通用工具函数（导出 getEmbeddingRuntime、rethrowCandidateSearchError），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "utility"]
+    },
+    "apps/server/src/routers/tools/_helpers/index.ts": {
+      "overview": "工具调用 API 路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/tools/_helpers/marketConnections.ts": {
+      "overview": "工具调用 API 路由中的「marketConnections」模块，实现 MARKET_CONNECTIONS_REQUEST_TIMEOUT_MS、isMarketConnectionsAuthError、isMarketConnectionsTimeoutError、listMarketConnectionsWithTimeout 等符号（导出 MARKET_CONNECTIONS_REQUEST_TIMEOUT_MS、isMarketConnectionsAuthError、isMarketConnectionsTimeoutError、listMarketConnectionsWithTimeout）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/tools/composio.ts": {
+      "overview": "工具调用 API 路由中的「composio」模块，实现 composioToolsRouter 等符号（导出 composioToolsRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/tools/index.ts": {
+      "overview": "工具调用 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 toolsRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/tools/market.ts": {
+      "overview": "工具调用 API 路由中的「market」模块，实现 marketRouter、throwSandboxAuthError、execInSandboxHandler 等符号（导出 marketRouter、throwSandboxAuthError、execInSandboxHandler），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/tools/mcp.ts": {
+      "overview": "工具调用 API 路由中的「mcp」模块，实现 mcpRouter 等符号（导出 mcpRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/tools/search.ts": {
+      "overview": "工具调用 API 路由中的「search」模块，实现 searchRouter、createUserSearchService 等符号（导出 searchRouter、createUserSearchService）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentDocument/documents.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「documents」模块，实现 documentsRouter 等符号（导出 documentsRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentDocument/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 agentDocumentRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/agentDocument/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 handleAgentDocumentVfsError、agentDocumentProcedure、agentDocumentProcedureWrite、agentDocumentVfsErrorToTRPCCode 等符号（导出 handleAgentDocumentVfsError、agentDocumentProcedure、agentDocumentProcedureWrite、agentDocumentVfsErrorToTRPCCode）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentDocument/skills.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「skills」模块，实现 skillsRouter、stripLeadingFrontmatter、convertSkillErrorToTRPC、resolveConvertibleDocumentBody 等符号（导出 skillsRouter、stripLeadingFrontmatter、convertSkillErrorToTRPC、resolveConvertibleDocumentBody），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentDocument/toolDocuments.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「toolDocuments」模块，实现 toolDocumentsRouter、emitCreateDocumentToolOutcome 等符号（导出 toolDocumentsRouter、emitCreateDocumentToolOutcome），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/agentDocument/vfs.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「vfs」模块，实现 vfsRouter 等符号（导出 vfsRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/user/index.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「index」模块，聚合导出该模块的公共接口（导出 userRouter），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/routers/lambda/user/onboarding.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「onboarding」模块，实现 onboardingRouter 等符号（导出 onboardingRouter），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/user/onboardingUnderstanding.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「onboardingUnderstanding」模块，实现 onboardingUnderstandingRouter、waitForProgressRecovery 等符号（导出 onboardingUnderstandingRouter、waitForProgressRecovery），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/user/procedures.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「procedures」模块，实现 userProcedure、understandingServiceProcedure、taskRecommendationServiceProcedure、onboardingGenerationProgressProcedure 等符号（导出 userProcedure、understandingServiceProcedure、taskRecommendationServiceProcedure、onboardingGenerationProgressProcedure）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/user/profile.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「profile」模块，实现 profileRouter、assertSafeAvatarInput 等符号（导出 profileRouter、assertSafeAvatarInput），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/user/settings.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「settings」模块，实现 settingsRouter、hasOwnerSettingChange、hasMemberSettingChange 等符号（导出 settingsRouter、hasOwnerSettingChange、hasMemberSettingChange），实现较为复杂。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/modules/KeyVaultsEncrypt/index.ts": {
+      "overview": "密钥加密模块中的「index」模块，聚合导出该模块的公共接口（导出 getKeyVaultsSecrets、isKeyVaultsSecretBearerToken、KeyVaultsGateKeeper、importAesKey）。",
+      "sections": [],
+      "tags": ["infrastructure", "entry-point", "class"]
+    },
+    "apps/server/src/modules/ModelRuntime/apiKeyManager.ts": {
+      "overview": "模型运行时基础设施模块中的「apiKeyManager」模块，实现 ApiKeyManager 等符号（导出 ApiKeyManager）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/ModelRuntime/inlineImageNormalizer.ts": {
+      "overview": "模型运行时基础设施模块中的「inlineImageNormalizer」模块，实现 sharpInlineImageNormalizer 等符号（导出 sharpInlineImageNormalizer）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/Redis/manager.ts": {
+      "overview": "Redis 缓存与队列基础设施模块中的「manager」模块，实现 isRedisDisabledByEnv、isRedisEnabled、initializeRedis、resetRedisClient 等符号（导出 isRedisDisabledByEnv、isRedisEnabled、initializeRedis、resetRedisClient）。",
+      "sections": [],
+      "tags": ["infrastructure", "class", "barrel"]
+    },
+    "apps/server/src/modules/Redis/redis.ts": {
+      "overview": "Redis 缓存与队列基础设施模块中的「redis」模块，实现 IoRedisRedisProvider 等符号（导出 IoRedisRedisProvider）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/Redis/types.ts": {
+      "overview": "Redis 缓存与队列基础设施模块中的「types」模块，定义模块使用的类型与接口（导出 RedisConfig）。",
+      "sections": [],
+      "tags": ["infrastructure", "type-definition"]
+    },
+    "apps/server/src/modules/Redis/utils.ts": {
+      "overview": "Redis 缓存与队列基础设施模块中的「utils」模块，提供通用工具函数（导出 normalizeRedisKey、normalizeRedisKeys、normalizeMsetValues、getJSONFromRedis）。",
+      "sections": [],
+      "tags": ["infrastructure", "utility", "barrel"]
+    },
+    "apps/server/src/modules/AgentRuntime/__tests__/mocks/modelRuntimeMock.ts": {
+      "overview": "Agent 运行时基础设施模块中的「modelRuntimeMock」模块，实现 createModelRuntimeMock 等符号（导出 createModelRuntimeMock），逻辑精简。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/adapters/composioConnectedIds.ts": {
+      "overview": "Agent 运行时基础设施模块中的「composioConnectedIds」模块，实现 loadConnectedComposioIds 等符号（导出 loadConnectedComposioIds）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmRelay/__tests__/fakeRedis.ts": {
+      "overview": "Agent 运行时基础设施模块中的「fakeRedis」模块，实现 FakeRedis、createStore、compareIds 等符号（导出 FakeRedis、createStore、compareIds）。",
+      "sections": [],
+      "tags": ["infrastructure", "class"]
+    },
+    "apps/server/src/modules/AgentRuntime/llmRelay/deployment.ts": {
+      "overview": "Agent 运行时基础设施模块中的「deployment」模块，实现 isLlmRelayDeploymentReady 等符号（导出 isLlmRelayDeploymentReady），逻辑精简。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentRuntime/resolveModelMediaCapabilities.ts": {
+      "overview": "Agent 运行时基础设施模块中的「resolveModelMediaCapabilities」模块，实现 resolveModelMediaCapabilities 等符号（导出 resolveModelMediaCapabilities）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/AgentTracing/S3SnapshotStore.ts": {
+      "overview": "Agent 链路追踪模块中的「S3SnapshotStore」模块，实现 buildFinalSnapshotKey、S3SnapshotStore、isPreconditionFailed 等符号（导出 buildFinalSnapshotKey、S3SnapshotStore、isPreconditionFailed）。",
+      "sections": [],
+      "tags": ["infrastructure", "data-access", "class"]
+    },
+    "apps/server/src/modules/AssistantStore/index.ts": {
+      "overview": "助手存储模块中的「index」模块，聚合导出该模块的公共接口（导出 AssistantStore）。",
+      "sections": [],
+      "tags": ["infrastructure", "entry-point", "class"]
+    },
+    "apps/server/src/modules/ContentChunk/index.ts": {
+      "overview": "内容分块模块中的「index」模块，聚合导出该模块的公共接口（导出 ContentChunk）。",
+      "sections": [],
+      "tags": ["infrastructure", "entry-point", "class"]
+    },
+    "apps/server/src/modules/ContentChunk/rules.ts": {
+      "overview": "内容分块模块中的「rules」模块，实现 ChunkingRuleParser 等符号（导出 ChunkingRuleParser），逻辑精简。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/GitHub/index.ts": {
+      "overview": "GitHub 集成模块中的「index」模块，聚合导出该模块的公共接口（导出 GitHub、GitHubError、GitHubParseError、GitHubNotFoundError），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/modules/GoalTracing/S3GoalTraceStore.ts": {
+      "overview": "目标链路追踪模块中的「S3GoalTraceStore」模块，实现 buildGoalTraceKey、buildGoalTracePartialKey、S3GoalTraceStore 等符号（导出 buildGoalTraceKey、buildGoalTracePartialKey、S3GoalTraceStore）。",
+      "sections": [],
+      "tags": ["infrastructure", "data-access", "class"]
+    },
+    "apps/server/src/modules/LLMGenerationTracing/S3TracingStore.ts": {
+      "overview": "LLM 生成链路追踪模块中的「S3TracingStore」模块，实现 buildTracingKey、S3TracingStore、sanitize、dateSegment 等符号（导出 buildTracingKey、S3TracingStore、sanitize、dateSegment）。",
+      "sections": [],
+      "tags": ["infrastructure", "data-access", "class"]
+    },
+    "apps/server/src/modules/Mecha/AgentToolsEngine/index.ts": {
+      "overview": "Mecha 核心机制模块中的「index」模块，聚合导出该模块的公共接口（导出 InstalledPlugin、ServerAgentToolsContext、ServerAgentToolsEngineConfig、ServerCreateAgentToolsEngineParams），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "entry-point", "barrel"]
+    },
+    "apps/server/src/modules/Mecha/AgentToolsEngine/types.ts": {
+      "overview": "Mecha 核心机制模块中的「types」模块，定义模块使用的类型与接口。",
+      "sections": [],
+      "tags": ["infrastructure", "type-definition"]
+    },
+    "apps/server/src/modules/Mecha/ContextEngineering/index.ts": {
+      "overview": "Mecha 核心机制模块中的「index」模块，聚合导出该模块的公共接口（导出 toContextSnapshot、serverMessagesEngine、BotPlatformContext、EvalContext）。",
+      "sections": [],
+      "tags": ["infrastructure", "entry-point", "barrel"]
+    },
+    "apps/server/src/modules/Mecha/ContextEngineering/providers/agentDocumentIndex.ts": {
+      "overview": "Mecha 核心机制模块中的「agentDocumentIndex」模块，实现 resolveServerAgentDocumentIndex 等符号（导出 resolveServerAgentDocumentIndex）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/Mecha/ContextEngineering/providers/index.ts": {
+      "overview": "Mecha 核心机制模块中的「index」模块，聚合导出该模块的公共接口（导出 resolveServerConnectorFeatures、createServerContextFactProviders、toIsoString、getAppUrl），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "entry-point"]
+    },
+    "apps/server/src/modules/Mecha/ContextEngineering/types.ts": {
+      "overview": "Mecha 核心机制模块中的「types」模块，定义模块使用的类型与接口（导出 AgentBuilderContext、AgentContextDocument、AgentManagementContext、BotPlatformContext），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "type-definition", "barrel"]
+    },
+    "apps/server/src/modules/Mecha/ModelParams/providers.ts": {
+      "overview": "Mecha 核心机制模块中的「providers」模块，实现 createServerModelParamsProviders、toModelCard 等符号（导出 createServerModelParamsProviders、toModelCard）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/ModelRuntime/trace.ts": {
+      "overview": "模型运行时基础设施模块中的「trace」模块，实现 createTraceOptions 等符号（导出 createTraceOptions）。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/PluginStore/index.ts": {
+      "overview": "插件商店模块中的「index」模块，聚合导出该模块的公共接口（导出 PluginStore）。",
+      "sections": [],
+      "tags": ["infrastructure", "entry-point", "class"]
+    },
+    "apps/server/src/modules/Redis/keys.ts": {
+      "overview": "Redis 缓存与队列基础设施模块中的「keys」模块，实现 RedisKeyNamespace、RedisKeys、RedisKeyScopeNamespace 等符号（导出 RedisKeyNamespace、RedisKeys、RedisKeyScopeNamespace），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure"]
+    },
+    "apps/server/src/modules/S3/index.ts": {
+      "overview": "基础设施模块 S3中的「index」模块，聚合导出该模块的公共接口（导出 fileSchema、listFileSchema、S3、FileS3），实现较为复杂。",
+      "sections": [],
+      "tags": ["infrastructure", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/router-hono/composio/handlers/oauthCallback.ts": {
+      "overview": "Hono Composio 集成路由中的「oauthCallback」模块，实现 composioOAuthCallback 等符号（导出 composioOAuthCallback），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/router-hono/composio/index.ts": {
+      "overview": "Hono Composio 集成路由中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["api-route", "entry-point"]
+    },
+    "apps/server/src/router-hono/dev.ts": {
+      "overview": "Hono HTTP 路由中的「dev」模块，实现 rootEnvPath 等符号（导出 rootEnvPath），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/__tests__/integration/README.md": {
+      "overview": "Lambda 无服务器 API 路由中的「README.md」模块，承载相关后端逻辑。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/__tests__/integration/aiAgent/helpers.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「helpers」模块，提供通用工具函数（导出 waitForOperationComplete、FILE_SERVICE_MOCK、createMockResponsesStream、createMockResponsesAPIStream）。",
+      "sections": [],
+      "tags": ["api-route", "utility", "barrel"]
+    },
+    "apps/server/src/routers/lambda/__tests__/integration/callbackRequest.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「callbackRequest」模块，实现 signedCallbackRequest 等符号（导出 signedCallbackRequest），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/__tests__/integration/helpers/openaiMock.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「openaiMock」模块，实现 createMockOpenAIResponsesAPIStream 等符号（导出 createMockOpenAIResponsesAPIStream）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/__tests__/integration/setup.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「setup」模块，实现 createTestContext、createTestUser、createTestAgent、createTestTopic 等符号（导出 createTestContext、createTestUser、createTestAgent、createTestTopic）。",
+      "sections": [],
+      "tags": ["api-route", "barrel"]
+    },
+    "apps/server/src/routers/lambda/_helpers/onboardingError.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「onboardingError」模块，实现 mapUnderstandingTRPCError、mapTaskRecommendationTRPCError 等符号（导出 mapUnderstandingTRPCError、mapTaskRecommendationTRPCError）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_helpers/runtimeErrorCause.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「runtimeErrorCause」模块，实现 toRuntimeErrorCause 等符号（导出 toRuntimeErrorCause），逻辑精简。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/_template.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「_template」模块，实现 sessionGroupRouter 等符号（导出 sessionGroupRouter）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/routers/lambda/messenger/testUtils.ts": {
+      "overview": "Lambda 无服务器 API 路由中的「testUtils」模块，提供自动化测试（导出 FANOUT_CAP、FANOUT_COUNT、fanoutRange、trackInFlight）。",
+      "sections": [],
+      "tags": ["api-route", "utility", "barrel"]
+    },
+    "apps/server/src/routers/tools/_helpers/scheduleToolCallReport.ts": {
+      "overview": "工具调用 API 路由中的「scheduleToolCallReport」模块，实现 scheduleToolCallReport、calculateObjectSizeBytes 等符号（导出 scheduleToolCallReport、calculateObjectSizeBytes）。",
+      "sections": [],
+      "tags": ["api-route"]
+    },
+    "apps/server/src/services/agent/index.ts": {
+      "overview": "领域服务 agent 入口中的「index」模块，聚合导出该模块的公共接口（导出 AgentService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/agentEvalConnector/index.ts": {
+      "overview": "领域服务 agentEvalConnector 入口中的「index」模块，聚合导出该模块的公共接口（导出 EvalConnectorBindingError、getEvalConnectorDatasetId、getLobeBenchForwardingEndpoint、AgentEvalConnectorService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/agentEvalMemory/index.ts": {
+      "overview": "领域服务 agentEvalMemory 入口中的「index」模块，聚合导出该模块的公共接口（导出 EMPTY_FIXTURE_HASH、EvalMemoryFixtureConflictError、AgentEvalMemoryService、EvalMemoryRuntimeService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/agentEvalRun/index.ts": {
+      "overview": "领域服务 agentEvalRun 入口中的「index」模块，聚合导出该模块的公共接口（导出 RUN_CREATE_ID_CONFLICT、AgentEvalRunService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/agentGroup/index.ts": {
+      "overview": "领域服务 agentGroup 入口中的「index」模块，聚合导出该模块的公共接口（导出 AgentGroupService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/agentIdentity/index.ts": {
+      "overview": "领域服务 agentIdentity 入口中的「index」模块，聚合导出该模块的公共接口（导出 AgentAccountErrorCode、AgentAccountError、isAgentAccountError、AgentAccountService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/agentQuota/index.ts": {
+      "overview": "领域服务 agentQuota 入口中的「index」模块，聚合导出该模块的公共接口（导出 AccountNotSignedInOnDeviceError、AgentQuotaService、readQuotaWindowMetadata、isForeignKeyViolation），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/agentRunBoard/index.ts": {
+      "overview": "领域服务 agentRunBoard 入口中的「index」模块，聚合导出该模块的公共接口（导出 classifyRun、filterRunsBy、buildAgentRunBoard、pendingInterventions），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/agentRuntime/index.ts": {
+      "overview": "领域服务 agentRuntime 入口中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/agentSignal/index.ts": {
+      "overview": "领域服务 agentSignal 入口中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/agentSpace/index.ts": {
+      "overview": "领域服务 agentSpace 入口中的「index」模块，聚合导出该模块的公共接口（导出 migrateAgentSpace、scheduleAgentSpaceMigration）。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/aiChat/index.ts": {
+      "overview": "领域服务 aiChat 入口中的「index」模块，聚合导出该模块的公共接口（导出 AiChatService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/aiGeneration/index.ts": {
+      "overview": "领域服务 aiGeneration 入口中的「index」模块，聚合导出该模块的公共接口（导出 AiGenerationService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/bot/index.ts": {
+      "overview": "领域服务 bot 入口中的「index」模块，聚合导出该模块的公共接口（导出 AgentBridgeService、BotMessageRouter、getBotMessageRouter、PlatformClient），逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/brief/index.ts": {
+      "overview": "领域服务 brief 入口中的「index」模块，聚合导出该模块的公共接口（导出 BriefService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/canvas/index.ts": {
+      "overview": "领域服务 canvas 入口中的「index」模块，聚合导出该模块的公共接口（导出 createFileServiceBlobStore、createCanvasStorageService），逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/chunk/index.ts": {
+      "overview": "领域服务 chunk 入口中的「index」模块，聚合导出该模块的公共接口（导出 ChunkService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/composio/index.ts": {
+      "overview": "领域服务 composio 入口中的「index」模块，聚合导出该模块的公共接口（导出 ComposioService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/connectorData/index.ts": {
+      "overview": "领域服务 connectorData 入口中的「index」模块，聚合导出该模块的公共接口（导出 ConnectorDataService、unavailable、isConfirmedProviderUnavailableError、isActiveReference），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/dashboard/index.ts": {
+      "overview": "领域服务 dashboard 入口中的「index」模块，聚合导出该模块的公共接口（导出 DASHBOARD_GRID、normalizeItemLayout、DashboardService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/desktopRelease/index.ts": {
+      "overview": "领域服务 desktopRelease 入口中的「index」模块，聚合导出该模块的公共接口（导出 resolveDesktopDownloadFromUrls、resolveDesktopDownload、getLatestDesktopReleaseFromGithub、getStableDesktopReleaseInfoFromUpdateServer）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/deviceGateway/index.ts": {
+      "overview": "领域服务 deviceGateway 入口中的「index」模块，聚合导出该模块的公共接口（导出 isPathWithinRoot、joinDevicePath、isValidDirectoryName、DeviceAttachment），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/discover/index.ts": {
+      "overview": "领域服务 discover 入口中的「index」模块，聚合导出该模块的公共接口（导出 DiscoverService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/documentAccess/index.ts": {
+      "overview": "领域服务 documentAccess 入口中的「index」模块，聚合导出该模块的公共接口（导出 canViewDocumentContent、getDocumentForViewer）。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/email/index.ts": {
+      "overview": "领域服务 email 入口中的「index」模块，聚合导出该模块的公共接口（导出 EmailService、EmailPayload、EmailResponse、EmailImplType）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/followUpAction/index.ts": {
+      "overview": "领域服务 followUpAction 入口中的「index」模块，聚合导出该模块的公共接口（导出 FollowUpActionService、EMPTY_RESULT）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/ftsSearch/index.ts": {
+      "overview": "领域服务 ftsSearch 入口中的「index」模块，聚合导出该模块的公共接口（导出 FTS_SEARCH_PROVIDERS、FtsSearchBackendUnavailableError、loadElasticsearchFtsSearchConfig、resolveFtsSearchProvider）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/ftsSearchSync/index.ts": {
+      "overview": "领域服务 ftsSearchSync 入口中的「index」模块，聚合导出该模块的公共接口（导出 getFtsSearchSyncService、isFtsSearchSyncEnabled、verifyFtsSearchSyncReadiness、FtsSearchSyncBulkRequestSample），逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/gateway/index.ts": {
+      "overview": "领域服务 gateway 入口中的「index」模块，聚合导出该模块的公共接口（导出 GatewayService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/generation/index.ts": {
+      "overview": "领域服务 generation 入口中的「index」模块，聚合导出该模块的公共接口（导出 fetchImageFromUrl、IMAGE_DOWNLOAD_RETRY_DELAYS_MS、GenerationService、isRetryableStatus），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/goal/index.ts": {
+      "overview": "领域服务 goal 入口中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/heterogeneousAgent/index.ts": {
+      "overview": "领域服务 heterogeneousAgent 入口中的「index」模块，聚合导出该模块的公共接口（导出 normalizeHeterogeneousFinishError、HeterogeneousAgentService、HeterogeneousPersistenceHandler、StaleHeteroOperationError），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/home/index.ts": {
+      "overview": "领域服务 home 入口中的「index」模块，聚合导出该模块的公共接口（导出 HomeService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/knowledgeBase/index.ts": {
+      "overview": "领域服务 knowledgeBase 入口中的「index」模块，聚合导出该模块的公共接口（导出 KnowledgeBaseSearchService、groupAndRankFiles），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/knowledgeBaseAccess/index.ts": {
+      "overview": "领域服务 knowledgeBaseAccess 入口中的「index」模块，聚合导出该模块的公共接口（导出 assertKnowledgeBaseBrowsable、getUseLevelKnowledgeBaseIds、getRestrictedKnowledgeBaseIds、assertFileNotInRestrictedKnowledgeBase），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/llmGenerationTracing/index.ts": {
+      "overview": "领域服务 llmGenerationTracing 入口中的「index」模块，聚合导出该模块的公共接口（导出 LLMGenerationTracingService、LLMGenerationFeedbackError、getLLMGenerationTracingService、createDefaultStore），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/market/index.ts": {
+      "overview": "领域服务 market 入口中的「index」模块，聚合导出该模块的公共接口（导出 LOBEHUB_SKILL_DISCOVERY_TIMEOUT_MS、LOBEHUB_SKILL_DISCOVERY_CONCURRENCY、LOBEHUB_SKILL_EXECUTION_TIMEOUT_MS、extractAccessToken），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/mcp/index.ts": {
+      "overview": "领域服务 mcp 入口中的「index」模块，聚合导出该模块的公共接口（导出 MCPService、mcpService、toMCPConnectionTRPCError、isMcpToolFailure），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/messenger/index.ts": {
+      "overview": "领域服务 messenger 入口中的「index」模块，聚合导出该模块的公共接口（导出 ConsumedLinkTokenMarker、LinkTokenPayload、consumeLinkToken、issueLinkToken），逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/notebook/index.ts": {
+      "overview": "领域服务 notebook 入口中的「index」模块，聚合导出该模块的公共接口（导出 NotebookRuntimeService、toServiceResult）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/oauthDeviceFlow/index.ts": {
+      "overview": "领域服务 oauthDeviceFlow 入口中的「index」模块，聚合导出该模块的公共接口（导出 OAuthInvalidGrantError、parseJwtExpiry、OAuthDeviceFlowService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/oidc/index.ts": {
+      "overview": "领域服务 oidc 入口中的「index」模块，聚合导出该模块的公共接口（导出 OIDCService、getOIDCProvider）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/onboarding/index.ts": {
+      "overview": "领域服务 onboarding 入口中的「index」模块，聚合导出该模块的公共接口（导出 OnboardingService、defaultAgentOnboardingState、formatNaturalList、isStructuredField），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/onboardingProgress/index.ts": {
+      "overview": "领域服务 onboardingProgress 入口中的「index」模块，聚合导出该模块的公共接口（导出 projectOnboardingGenerationProgress、onboardingProgressEventId、publishOnboardingGenerationProgress、subscribeToOnboardingGenerationProgress），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/pageCollab/index.ts": {
+      "overview": "领域服务 pageCollab 入口中的「index」模块，聚合导出该模块的公共接口（导出 createPageSessions、resolvePageAccess、resolveRoomAccess、isPageCollabEnabled）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/projectReview/index.ts": {
+      "overview": "领域服务 projectReview 入口中的「index」模块，聚合导出该模块的公共接口（导出 ProjectReviewService、siteReviewTitle、sitePreviewUrl），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/queue/index.ts": {
+      "overview": "领域服务 queue 入口中的「index」模块，聚合导出该模块的公共接口（导出 QueueServiceImpl、QueueService、HealthCheckResult、QueueMessage），逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/recall/index.ts": {
+      "overview": "领域服务 recall 入口中的「index」模块，聚合导出该模块的公共接口（导出 RECALL_TYPES、RECALL_MAX_LIMIT_PER_TYPE、RecallService、mergeTopics）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/redis/index.ts": {
+      "overview": "领域服务 redis 入口中的「index」模块，聚合导出该模块的公共接口（导出 redisService）。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/resourcePermission/index.ts": {
+      "overview": "领域服务 resourcePermission 入口中的「index」模块，聚合导出该模块的公共接口（导出 buildResourcePermissionState、isAccessLevelAllowed、getResourceMeta、isCollaborativeBuiltinAgent），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/resourceTransferRequest/index.ts": {
+      "overview": "领域服务 resourceTransferRequest 入口中的「index」模块，聚合导出该模块的公共接口（导出 TRANSFERABLE_TO_MEMBER_RESOURCE_TYPES、isMemberTransferSupported、assertTransferRecipientValid、assertRecipientCanOwn）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/sandbox/index.ts": {
+      "overview": "领域服务 sandbox 入口中的「index」模块，聚合导出该模块的公共接口（导出 isSandboxAvailableForUser、isPathWithin、sandboxStorageBinding、getSandboxProviderKind），逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/search/index.ts": {
+      "overview": "领域服务 search 入口中的「index」模块，聚合导出该模块的公共接口（导出 DEFAULT_CRAWLER_IMPLS、DEFAULT_SEARCH_IMPLS、resolveOrderedChannels、SearchService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/skill/index.ts": {
+      "overview": "领域服务 skill 入口中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/skillManagement/index.ts": {
+      "overview": "领域服务 skillManagement 入口中的「index」模块，聚合导出该模块的公共接口，逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/systemAgent/index.ts": {
+      "overview": "领域服务 systemAgent 入口中的「index」模块，聚合导出该模块的公共接口（导出 SystemAgentService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/taskLifecycle/index.ts": {
+      "overview": "领域服务 taskLifecycle 入口中的「index」模块，聚合导出该模块的公共接口（导出 TaskLifecycleService、getBriefMode、isTerminal），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/taskScheduler/index.ts": {
+      "overview": "领域服务 taskScheduler 入口中的「index」模块，聚合导出该模块的公共接口（导出 createTaskSchedulerModule、LocalTaskScheduler、QStashTaskScheduler、setTaskSchedulerExecutionCallback），逻辑精简。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/taskTemplate/index.ts": {
+      "overview": "领域服务 taskTemplate 入口中的「index」模块，聚合导出该模块的公共接口（导出 createTaskTemplateRecommendationSeedKey、TaskTemplateService、clampRecommendationCount、getInstanceSeedScope）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/toolExecution/index.ts": {
+      "overview": "领域服务 toolExecution 入口中的「index」模块，聚合导出该模块的公共接口（导出 ToolExecutionService、clampErrorMessage、normalizeExecutionError、getThrownErrorText），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/topicAutoSummary/index.ts": {
+      "overview": "领域服务 topicAutoSummary 入口中的「index」模块，聚合导出该模块的公共接口（导出 TopicAutoSummaryService、errorTypeOf、isClientOnlyModelError、userSettingsRejected），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/topicReference/index.ts": {
+      "overview": "领域服务 topicReference 入口中的「index」模块，聚合导出该模块的公共接口（导出 TopicReferenceService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/tts/index.ts": {
+      "overview": "领域服务 tts 入口中的「index」模块，聚合导出该模块的公共接口（导出 INLINE_TTS_AUDIO_FORMATS、INLINE_TTS_MAX_INPUT_CHARACTERS、TTSRequestError、TTSProviderError），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/usage/index.ts": {
+      "overview": "领域服务 usage 入口中的「index」模块，聚合导出该模块的公共接口（导出 UsageRecordService），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/user/index.ts": {
+      "overview": "领域服务 user 入口中的「index」模块，聚合导出该模块的公共接口（导出 UserService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/userSkill/index.ts": {
+      "overview": "领域服务 userSkill 入口中的「index」模块，聚合导出该模块的公共接口（导出 isUserSkillIdentifier、readTaskSkillIds、canonicalUserSkillIdentifier、toRuntimeSkill），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/vent/index.ts": {
+      "overview": "领域服务 vent 入口中的「index」模块，聚合导出该模块的公共接口（导出 formatVentResultContent、createRedisVentLedger、createVentService、buildVentId）。",
+      "sections": [],
+      "tags": ["service", "entry-point"]
+    },
+    "apps/server/src/services/verify/index.ts": {
+      "overview": "领域服务 verify 入口中的「index」模块，聚合导出该模块的公共接口（导出 AcceptanceMergeSummary、collectCheckIds、mergeAcceptanceRounds、planCheckIdRemap）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/webBrowsing/index.ts": {
+      "overview": "领域服务 webBrowsing 入口中的「index」模块，聚合导出该模块的公共接口（导出 WebBrowsingDocumentService、hashContent、wrapJsonCrawlContent）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/webhookUser/index.ts": {
+      "overview": "领域服务 webhookUser 入口中的「index」模块，聚合导出该模块的公共接口（导出 WebhookUserService）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class"]
+    },
+    "apps/server/src/services/widget/index.ts": {
+      "overview": "领域服务 widget 入口中的「index」模块，聚合导出该模块的公共接口（导出 WidgetFlowError、WidgetService、executeWidgetRun、createWidgetSandboxRunner），实现较为复杂。",
+      "sections": [],
+      "tags": ["service", "entry-point", "class", "barrel"]
+    },
+    "apps/server/src/services/workRegistration/index.ts": {
+      "overview": "领域服务 workRegistration 入口中的「index」模块，聚合导出该模块的公共接口（导出 LocalRunShellWorksResult、registerShellWorksForLocalRun、registerWorksForOperation、RegisterWorksForOperationParams）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    },
+    "apps/server/src/services/workspacePermission/index.ts": {
+      "overview": "领域服务 workspacePermission 入口中的「index」模块，聚合导出该模块的公共接口（导出 isWorkspacePrimaryOwner、resolveWorkspaceGrantedPermissions、getWorkspaceScopedPermissionMatches、hasWorkspaceScopedPermission）。",
+      "sections": [],
+      "tags": ["service", "entry-point", "barrel"]
+    }
+  },
+  "generatedAt": "2026-11-16T22:32:52.706Z",
+  "generatedBy": "understand / deterministic code-lesson writer (zh)",
+  "version": 1
+}

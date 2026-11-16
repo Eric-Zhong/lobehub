@@ -1,0 +1,95 @@
+# .understandignore — patterns for files/dirs to exclude from analysis
+# Syntax: same as .gitignore (globs, # comments, ! negation, trailing / for dirs)
+#
+# Built-in defaults (always excluded unless negated):
+#   node_modules/, .git/, dist/, build/, obj/, *.lock, *.min.js, .ua/ etc.
+#
+# 用户确认：启用推荐排除（测试文件、docs/、locales/、生成文件等），
+# 并将分析范围限定为核心代码：src/ + apps/server/ + packages/ + 根配置。
+
+# --- 目录级排除（非核心范围） ---
+/apps/auth/
+/apps/cli/
+/apps/desktop/
+/apps/share/
+/apps/workbench/
+docs/
+locales/
+e2e/
+scripts/
+tests/
+changelog/
+docker-compose/
+patches/
+plugins/
+public/
+dist/
+.next/
+coverage/
+.vitest-reports/
+__mocks__/
+
+# --- 测试文件排除 ---
+*.test.*
+*.spec.*
+*.snap
+**/*Tests.cs
+**/*Test.cs
+**/*Fixture.cs
+**/*.Tests.csproj
+**/src/test/**
+**/*Test.java
+**/*IT.java
+**/*Spec.kt
+**/*_test.go
+**/*_test.cc
+**/*_test.cpp
+**/*_test.cxx
+**/*Test.cc
+**/*Test.cpp
+**/*_unittest.cc
+**/*_unittest.cpp
+**/*_browsertest.cc
+**/*_benchmark.cc
+**/*Benchmark.cpp
+**/test_*.py
+**/*_test.py
+**/tests.py
+**/conftest.py
+**/tests.rs
+**/test_*.rs
+**/*_test.rs
+**/bench_*.rs
+**/*_bench.rs
+**/*_spec.rb
+**/*_test.rb
+**/test_*.rb
+**/spec_helper.rb
+**/test_helper.rb
+**/rails_helper.rb
+**/Tests/**/*.swift
+**/Specs/**/*.swift
+
+# --- 生成物 / 缓存 / 类型声明 ---
+*.tsbuildinfo
+next-env.d.ts
+*.min.js
+*.map
+*.lock
+bun.lockb
+*.csv
+*.xls*
+*.ppt*
+*.doc*
+.env
+.env.local
+.env*.local
+
+# --- 生成的 SPA 模板与运行时 ---
+src/app/spa/[variants]/[[...path]]/spaHtmlTemplates.ts
+src/app/spa-auth/authHtmlTemplate.ts
+src/app/spa-share/shareHtmlTemplate.ts
+src/app/spa-workbench/workbenchHtmlTemplate.ts
+public/canvas-runtime/
+public/_spa*/
+public/spa/
